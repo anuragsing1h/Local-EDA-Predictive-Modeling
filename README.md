@@ -3,7 +3,7 @@
 An end-to-end exploratory data analysis, predictive modeling, and interactive web app built on ball-by-ball Indian Premier League data (2008-2026).
 
 ## Live Demo
-- **App:** *(Add your Streamlit Community Cloud link here after deploying)*
+- **App:** https://local-eda-predictive-modeling-gxrfgaeebjtfqeruiwxgaj.streamlit.app/
 
 ## Model Comparison
 | Model | MAE (runs) | RMSE (runs) | R2 |
