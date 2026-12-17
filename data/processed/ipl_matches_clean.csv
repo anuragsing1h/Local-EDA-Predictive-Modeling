@@ -1,0 +1,1212 @@
+match_id,season,date,city,venue,toss_winner,toss_decision,winner
+335982,2007/08,2008-04-18,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Kolkata Knight Riders
+335983,2007/08,2008-04-19,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Chennai Super Kings,bat,Chennai Super Kings
+335984,2007/08,2008-04-19,Delhi,"Feroz Shah Kotla, Delhi",Rajasthan Royals,bat,Delhi Capitals
+335985,2007/08,2008-04-20,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Royal Challengers Bengaluru
+335986,2007/08,2008-04-20,Kolkata,"Eden Gardens, Kolkata",Deccan Chargers,bat,Kolkata Knight Riders
+335987,2007/08,2008-04-21,Jaipur,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,bat,Rajasthan Royals
+335988,2007/08,2008-04-22,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,bat,Delhi Capitals
+335989,2007/08,2008-04-23,Chennai,MA Chidambaram Stadium,Mumbai Indians,field,Chennai Super Kings
+335990,2007/08,2008-04-24,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Rajasthan Royals,field,Rajasthan Royals
+335991,2007/08,2008-04-25,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Mumbai Indians,field,Punjab Kings
+335992,2007/08,2008-04-26,Bangalore,"M Chinnaswamy Stadium, Bangalore",Rajasthan Royals,field,Rajasthan Royals
+335993,2007/08,2008-04-26,Chennai,MA Chidambaram Stadium,Kolkata Knight Riders,bat,Chennai Super Kings
+335994,2007/08,2008-04-27,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Deccan Chargers,field,Deccan Chargers
+335995,2007/08,2008-04-27,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Delhi Capitals,bat,Punjab Kings
+335996,2007/08,2008-04-28,Bangalore,"M Chinnaswamy Stadium, Bangalore",Chennai Super Kings,bat,Chennai Super Kings
+335997,2007/08,2008-04-29,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Mumbai Indians
+335998,2007/08,2008-04-30,Delhi,"Feroz Shah Kotla, Delhi",Royal Challengers Bengaluru,field,Delhi Capitals
+335999,2007/08,2008-05-01,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,field,Punjab Kings
+336000,2007/08,2008-05-01,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Rajasthan Royals
+336001,2007/08,2008-05-02,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Delhi Capitals
+336003,2007/08,2008-05-03,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,bat,Punjab Kings
+336034,2007/08,2008-05-03,Bangalore,"M Chinnaswamy Stadium, Bangalore",Deccan Chargers,field,Royal Challengers Bengaluru
+336004,2007/08,2008-05-04,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Delhi Capitals,field,Mumbai Indians
+336005,2007/08,2008-05-04,Jaipur,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,bat,Rajasthan Royals
+336006,2007/08,2008-05-05,Bangalore,"M Chinnaswamy Stadium, Bangalore",Punjab Kings,field,Punjab Kings
+336007,2007/08,2008-05-06,Chennai,MA Chidambaram Stadium,Deccan Chargers,field,Deccan Chargers
+336008,2007/08,2008-05-07,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Mumbai Indians,field,Mumbai Indians
+336009,2007/08,2008-05-08,Delhi,"Feroz Shah Kotla, Delhi",Chennai Super Kings,field,Chennai Super Kings
+336010,2007/08,2008-05-08,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+336011,2007/08,2008-05-09,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+336013,2007/08,2008-05-10,Chennai,MA Chidambaram Stadium,Punjab Kings,field,Chennai Super Kings
+336014,2007/08,2008-05-11,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Kolkata Knight Riders,bat,Kolkata Knight Riders
+336015,2007/08,2008-05-11,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+336016,2007/08,2008-05-12,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Royal Challengers Bengaluru,bat,Punjab Kings
+336017,2007/08,2008-05-13,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+336018,2007/08,2008-05-14,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+336020,2007/08,2008-05-15,Delhi,"Feroz Shah Kotla, Delhi",Deccan Chargers,field,Delhi Capitals
+336021,2007/08,2008-05-16,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+336023,2007/08,2008-05-17,Jaipur,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bengaluru,field,Rajasthan Royals
+336024,2007/08,2008-05-18,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,field,Mumbai Indians
+336026,2007/08,2008-05-19,Bangalore,"M Chinnaswamy Stadium, Bangalore",Delhi Capitals,field,Delhi Capitals
+336027,2007/08,2008-05-20,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,field,Rajasthan Royals
+336028,2007/08,2008-05-21,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Punjab Kings
+336029,2007/08,2008-05-21,Chennai,MA Chidambaram Stadium,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+336031,2007/08,2008-05-23,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+336032,2007/08,2008-05-24,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Delhi Capitals
+336033,2007/08,2008-05-24,Chennai,MA Chidambaram Stadium,Rajasthan Royals,bat,Rajasthan Royals
+336002,2007/08,2008-05-25,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,bat,Royal Challengers Bengaluru
+336035,2007/08,2008-05-25,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,bat,Kolkata Knight Riders
+336036,2007/08,2008-05-26,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+336037,2007/08,2008-05-27,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,bat,Chennai Super Kings
+336012,2007/08,2008-05-28,Bangalore,"M Chinnaswamy Stadium, Bangalore",Mumbai Indians,field,Mumbai Indians
+336019,2007/08,2008-05-28,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Rajasthan Royals,field,Punjab Kings
+336038,2007/08,2008-05-30,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Rajasthan Royals
+336039,2007/08,2008-05-31,Mumbai,"Wankhede Stadium, Mumbai",Punjab Kings,bat,Chennai Super Kings
+336040,2007/08,2008-06-01,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Rajasthan Royals,field,Rajasthan Royals
+392181,2009,2009-04-18,Cape Town,"Newlands, Cape Town",Chennai Super Kings,field,Mumbai Indians
+392182,2009,2009-04-18,Cape Town,"Newlands, Cape Town",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+392184,2009,2009-04-19,Cape Town,"Newlands, Cape Town",Kolkata Knight Riders,bat,Deccan Chargers
+392185,2009,2009-04-20,Port Elizabeth,"St George's Park, Port Elizabeth",Chennai Super Kings,bat,Chennai Super Kings
+392188,2009,2009-04-22,Cape Town,"Newlands, Cape Town",Deccan Chargers,bat,Deccan Chargers
+392189,2009,2009-04-23,Durban,"Kingsmead, Durban",Delhi Capitals,bat,Delhi Capitals
+392190,2009,2009-04-23,Cape Town,"Newlands, Cape Town",Kolkata Knight Riders,field,
+392191,2009,2009-04-24,Durban,"Kingsmead, Durban",Royal Challengers Bengaluru,bat,Punjab Kings
+392192,2009,2009-04-25,Durban,"Kingsmead, Durban",Deccan Chargers,bat,Deccan Chargers
+392194,2009,2009-04-26,Port Elizabeth,"St George's Park, Port Elizabeth",Royal Challengers Bengaluru,bat,Delhi Capitals
+392195,2009,2009-04-26,Cape Town,"Newlands, Cape Town",Punjab Kings,bat,Punjab Kings
+392196,2009,2009-04-27,Durban,"Kingsmead, Durban",Deccan Chargers,field,Deccan Chargers
+392197,2009,2009-04-27,Port Elizabeth,"St George's Park, Port Elizabeth",Mumbai Indians,bat,Mumbai Indians
+392198,2009,2009-04-28,Centurion,"SuperSport Park, Centurion",Delhi Capitals,bat,Rajasthan Royals
+392199,2009,2009-04-29,Durban,"Kingsmead, Durban",Kolkata Knight Riders,bat,Royal Challengers Bengaluru
+392200,2009,2009-04-29,Durban,"Kingsmead, Durban",Punjab Kings,bat,Punjab Kings
+392201,2009,2009-04-30,Centurion,"SuperSport Park, Centurion",Delhi Capitals,field,Delhi Capitals
+392202,2009,2009-04-30,Centurion,"SuperSport Park, Centurion",Rajasthan Royals,field,Chennai Super Kings
+392203,2009,2009-05-01,East London,"Buffalo Park, East London",Mumbai Indians,bat,Mumbai Indians
+392204,2009,2009-05-01,Durban,"Kingsmead, Durban",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+392205,2009,2009-05-02,Port Elizabeth,"St George's Park, Port Elizabeth",Deccan Chargers,bat,Rajasthan Royals
+392206,2009,2009-05-02,Johannesburg,"Wanderers Stadium, Johannesburg",Delhi Capitals,field,Chennai Super Kings
+392207,2009,2009-05-03,Port Elizabeth,"St George's Park, Port Elizabeth",Kolkata Knight Riders,bat,Punjab Kings
+392208,2009,2009-05-03,Johannesburg,"Wanderers Stadium, Johannesburg",Mumbai Indians,bat,Royal Challengers Bengaluru
+392209,2009,2009-05-04,East London,"Buffalo Park, East London",Chennai Super Kings,bat,Chennai Super Kings
+392210,2009,2009-05-05,Durban,"Kingsmead, Durban",Punjab Kings,field,Rajasthan Royals
+392211,2009,2009-05-05,Durban,"Kingsmead, Durban",Kolkata Knight Riders,bat,Delhi Capitals
+392212,2009,2009-05-06,Centurion,"SuperSport Park, Centurion",Deccan Chargers,bat,Deccan Chargers
+392213,2009,2009-05-07,Centurion,"SuperSport Park, Centurion",Rajasthan Royals,field,Rajasthan Royals
+392215,2009,2009-05-08,East London,"Buffalo Park, East London",Mumbai Indians,bat,Delhi Capitals
+392216,2009,2009-05-09,Kimberley,"Diamond Oval, Kimberley",Punjab Kings,field,Punjab Kings
+392217,2009,2009-05-09,Kimberley,"Diamond Oval, Kimberley",Rajasthan Royals,bat,Chennai Super Kings
+392218,2009,2009-05-10,Port Elizabeth,"St George's Park, Port Elizabeth",Mumbai Indians,bat,Mumbai Indians
+392219,2009,2009-05-10,Johannesburg,"Wanderers Stadium, Johannesburg",Delhi Capitals,field,Delhi Capitals
+392220,2009,2009-05-11,Kimberley,"Diamond Oval, Kimberley",Deccan Chargers,bat,Deccan Chargers
+392221,2009,2009-05-12,Centurion,"SuperSport Park, Centurion",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+392222,2009,2009-05-12,Centurion,"SuperSport Park, Centurion",Punjab Kings,bat,Mumbai Indians
+392223,2009,2009-05-13,Durban,"Kingsmead, Durban",Deccan Chargers,field,Delhi Capitals
+392224,2009,2009-05-14,Durban,"Kingsmead, Durban",Chennai Super Kings,bat,Royal Challengers Bengaluru
+392225,2009,2009-05-14,Durban,"Kingsmead, Durban",Rajasthan Royals,bat,Rajasthan Royals
+392226,2009,2009-05-15,Bloemfontein,"Mangaung Oval, Bloemfontein",Punjab Kings,field,Punjab Kings
+392227,2009,2009-05-16,Port Elizabeth,"St George's Park, Port Elizabeth",Mumbai Indians,bat,Chennai Super Kings
+392228,2009,2009-05-16,Johannesburg,"Wanderers Stadium, Johannesburg",Deccan Chargers,field,Deccan Chargers
+392229,2009,2009-05-17,Johannesburg,"Wanderers Stadium, Johannesburg",Deccan Chargers,field,Punjab Kings
+392230,2009,2009-05-17,Bloemfontein,"Mangaung Oval, Bloemfontein",Delhi Capitals,bat,Delhi Capitals
+392231,2009,2009-05-18,Centurion,"SuperSport Park, Centurion",Chennai Super Kings,bat,Kolkata Knight Riders
+392232,2009,2009-05-19,Johannesburg,"Wanderers Stadium, Johannesburg",Delhi Capitals,bat,Royal Challengers Bengaluru
+392233,2009,2009-05-20,Durban,"Kingsmead, Durban",Kolkata Knight Riders,field,Kolkata Knight Riders
+392234,2009,2009-05-20,Durban,"Kingsmead, Durban",Chennai Super Kings,bat,Chennai Super Kings
+392235,2009,2009-05-21,Centurion,"SuperSport Park, Centurion",Delhi Capitals,field,Delhi Capitals
+392236,2009,2009-05-21,Centurion,"SuperSport Park, Centurion",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+392237,2009,2009-05-22,Centurion,"SuperSport Park, Centurion",Deccan Chargers,field,Deccan Chargers
+392238,2009,2009-05-23,Johannesburg,"Wanderers Stadium, Johannesburg",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+392239,2009,2009-05-24,Johannesburg,"Wanderers Stadium, Johannesburg",Royal Challengers Bengaluru,field,Deccan Chargers
+419106,2009/10,2010-03-12,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Deccan Chargers,field,Kolkata Knight Riders
+419107,2009/10,2010-03-13,Mumbai,"Brabourne Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+419108,2009/10,2010-03-13,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Delhi Capitals,field,Delhi Capitals
+419109,2009/10,2010-03-14,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+419110,2009/10,2010-03-14,Chennai,MA Chidambaram Stadium,Deccan Chargers,bat,Deccan Chargers
+419111,2009/10,2010-03-15,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Delhi Capitals,field,Delhi Capitals
+419112,2009/10,2010-03-16,Bangalore,"M Chinnaswamy Stadium, Bangalore",Punjab Kings,bat,Royal Challengers Bengaluru
+419113,2009/10,2010-03-16,Kolkata,"Eden Gardens, Kolkata",Chennai Super Kings,bat,Chennai Super Kings
+419114,2009/10,2010-03-17,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Mumbai Indians
+419115,2009/10,2010-03-18,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+419116,2009/10,2010-03-19,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Chennai Super Kings
+419117,2009/10,2010-03-19,Cuttack,"Barabati Stadium, Cuttack",Punjab Kings,field,Deccan Chargers
+419118,2009/10,2010-03-20,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Rajasthan Royals,bat,Rajasthan Royals
+419119,2009/10,2010-03-20,Mumbai,"Brabourne Stadium, Mumbai",Mumbai Indians,bat,Royal Challengers Bengaluru
+419120,2009/10,2010-03-21,Cuttack,"Barabati Stadium, Cuttack",Deccan Chargers,bat,Deccan Chargers
+419121,2009/10,2010-03-21,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,
+419122,2009/10,2010-03-22,Mumbai,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,bat,Mumbai Indians
+419123,2009/10,2010-03-23,Bangalore,"M Chinnaswamy Stadium, Bangalore",Chennai Super Kings,field,Royal Challengers Bengaluru
+419124,2009/10,2010-03-24,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Rajasthan Royals
+419125,2009/10,2010-03-25,Mumbai,"Brabourne Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+419128,2009/10,2010-03-25,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Delhi Capitals
+419126,2009/10,2010-03-26,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Deccan Chargers,bat,Rajasthan Royals
+419127,2009/10,2010-03-27,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Kolkata Knight Riders,bat,Kolkata Knight Riders
+419129,2009/10,2010-03-28,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Rajasthan Royals,bat,Rajasthan Royals
+419130,2009/10,2010-03-28,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Deccan Chargers,field,Mumbai Indians
+419131,2009/10,2010-03-29,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+419132,2009/10,2010-03-30,Mumbai,"Brabourne Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+419133,2009/10,2010-03-31,Chennai,MA Chidambaram Stadium,Royal Challengers Bengaluru,bat,Chennai Super Kings
+419134,2009/10,2010-03-31,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+419135,2009/10,2010-04-01,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+419136,2009/10,2010-04-02,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,bat,Royal Challengers Bengaluru
+419137,2009/10,2010-04-03,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+419138,2009/10,2010-04-03,Mumbai,"Brabourne Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+419139,2009/10,2010-04-04,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Punjab Kings
+419140,2009/10,2010-04-04,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+419141,2009/10,2010-04-05,Nagpur,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Rajasthan Royals,bat,Rajasthan Royals
+419142,2009/10,2010-04-06,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+419143,2009/10,2010-04-07,Jaipur,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,bat,Rajasthan Royals
+419144,2009/10,2010-04-07,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+419145,2009/10,2010-04-08,Bangalore,"M Chinnaswamy Stadium, Bangalore",Deccan Chargers,field,Deccan Chargers
+419146,2009/10,2010-04-09,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Mumbai Indians,bat,Punjab Kings
+419147,2009/10,2010-04-10,Nagpur,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Chennai Super Kings,bat,Deccan Chargers
+419148,2009/10,2010-04-10,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+419149,2009/10,2010-04-11,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Punjab Kings
+419150,2009/10,2010-04-11,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Mumbai Indians
+419151,2009/10,2010-04-12,Nagpur,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Royal Challengers Bengaluru,field,Deccan Chargers
+419152,2009/10,2010-04-13,Mumbai,"Brabourne Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+419153,2009/10,2010-04-13,Chennai,MA Chidambaram Stadium,Kolkata Knight Riders,bat,Chennai Super Kings
+419154,2009/10,2010-04-14,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Royal Challengers Bengaluru
+419155,2009/10,2010-04-15,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Delhi Capitals
+419156,2009/10,2010-04-16,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Deccan Chargers,field,Deccan Chargers
+419157,2009/10,2010-04-17,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Mumbai Indians
+419158,2009/10,2010-04-17,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,bat,Kolkata Knight Riders
+419159,2009/10,2010-04-18,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Chennai Super Kings,field,Chennai Super Kings
+419160,2009/10,2010-04-18,Delhi,"Feroz Shah Kotla, Delhi",Deccan Chargers,bat,Deccan Chargers
+419161,2009/10,2010-04-19,Kolkata,"Eden Gardens, Kolkata",Mumbai Indians,bat,Kolkata Knight Riders
+419162,2009/10,2010-04-21,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Mumbai Indians,bat,Mumbai Indians
+419163,2009/10,2010-04-22,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Chennai Super Kings,bat,Chennai Super Kings
+419164,2009/10,2010-04-24,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Deccan Chargers,bat,Royal Challengers Bengaluru
+419165,2009/10,2010-04-25,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Chennai Super Kings,bat,Chennai Super Kings
+501198,2011,2011-04-08,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+501199,2011,2011-04-09,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Rajasthan Royals,field,Rajasthan Royals
+501200,2011,2011-04-09,Kochi,"Nehru Stadium, Kochi",Kochi Tuskers Kerala,bat,Royal Challengers Bengaluru
+501201,2011,2011-04-10,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Mumbai Indians
+501202,2011,2011-04-10,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Punjab Kings,bat,Pune Warriors
+501203,2011,2011-04-11,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+501204,2011,2011-04-12,Jaipur,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,bat,Rajasthan Royals
+501205,2011,2011-04-12,Bangalore,"M Chinnaswamy Stadium, Bangalore",Mumbai Indians,field,Mumbai Indians
+501206,2011,2011-04-13,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+501207,2011,2011-04-13,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Kochi Tuskers Kerala,bat,Pune Warriors
+501208,2011,2011-04-14,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,field,Deccan Chargers
+501209,2011,2011-04-15,Jaipur,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,field,Kolkata Knight Riders
+501210,2011,2011-04-15,Mumbai,"Wankhede Stadium, Mumbai",Kochi Tuskers Kerala,field,Kochi Tuskers Kerala
+501211,2011,2011-04-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+501212,2011,2011-04-16,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,field,Punjab Kings
+501213,2011,2011-04-17,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Delhi Capitals,field,Delhi Capitals
+501214,2011,2011-04-17,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+501216,2011,2011-04-19,Delhi,"Feroz Shah Kotla, Delhi",Deccan Chargers,bat,Deccan Chargers
+501218,2011,2011-04-20,Mumbai,"Wankhede Stadium, Mumbai",Pune Warriors,bat,Mumbai Indians
+501219,2011,2011-04-20,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kochi Tuskers Kerala
+501220,2011,2011-04-21,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Rajasthan Royals,field,Punjab Kings
+501221,2011,2011-04-22,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Mumbai Indians
+501222,2011,2011-04-22,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+501223,2011,2011-04-23,Delhi,"Feroz Shah Kotla, Delhi",Punjab Kings,field,Delhi Capitals
+501224,2011,2011-04-24,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,field,Mumbai Indians
+501225,2011,2011-04-24,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+501226,2011,2011-04-25,Chennai,MA Chidambaram Stadium,Pune Warriors,field,Chennai Super Kings
+501227,2011,2011-04-26,Delhi,"Feroz Shah Kotla, Delhi",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+501228,2011,2011-04-27,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Pune Warriors,bat,Chennai Super Kings
+501229,2011,2011-04-27,Kochi,"Nehru Stadium, Kochi",Kochi Tuskers Kerala,field,Deccan Chargers
+501230,2011,2011-04-28,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Kolkata Knight Riders
+501231,2011,2011-04-29,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+501232,2011,2011-04-29,Bangalore,"M Chinnaswamy Stadium, Bangalore",Pune Warriors,field,Royal Challengers Bengaluru
+501233,2011,2011-04-30,Kochi,"Nehru Stadium, Kochi",Delhi Capitals,bat,Delhi Capitals
+501234,2011,2011-04-30,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+501235,2011,2011-05-01,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+501236,2011,2011-05-01,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+501237,2011,2011-05-02,Mumbai,"Wankhede Stadium, Mumbai",Punjab Kings,field,Mumbai Indians
+501238,2011,2011-05-02,Delhi,"Feroz Shah Kotla, Delhi",Kochi Tuskers Kerala,field,Kochi Tuskers Kerala
+501239,2011,2011-05-03,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,field,Kolkata Knight Riders
+501240,2011,2011-05-04,Chennai,MA Chidambaram Stadium,Rajasthan Royals,bat,Chennai Super Kings
+501241,2011,2011-05-04,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Pune Warriors,field,Mumbai Indians
+501242,2011,2011-05-05,Kochi,"Nehru Stadium, Kochi",Kolkata Knight Riders,field,Kochi Tuskers Kerala
+501243,2011,2011-05-05,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Delhi Capitals,field,Delhi Capitals
+501244,2011,2011-05-06,Bangalore,"M Chinnaswamy Stadium, Bangalore",Punjab Kings,field,Royal Challengers Bengaluru
+501246,2011,2011-05-07,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Mumbai Indians
+501247,2011,2011-05-08,Bangalore,"M Chinnaswamy Stadium, Bangalore",Kochi Tuskers Kerala,bat,Royal Challengers Bengaluru
+501248,2011,2011-05-08,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,bat,Pune Warriors
+501249,2011,2011-05-09,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Chennai Super Kings
+501250,2011,2011-05-10,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,bat,Pune Warriors
+501251,2011,2011-05-10,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Mumbai Indians,field,Punjab Kings
+501252,2011,2011-05-11,Jaipur,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+501253,2011,2011-05-12,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+501254,2011,2011-05-13,Indore,"Holkar Cricket Stadium, Indore",Punjab Kings,field,Punjab Kings
+501256,2011,2011-05-14,Mumbai,"Wankhede Stadium, Mumbai",Deccan Chargers,bat,Deccan Chargers
+501257,2011,2011-05-15,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Delhi Capitals,field,Punjab Kings
+501258,2011,2011-05-15,Indore,"Holkar Cricket Stadium, Indore",Kochi Tuskers Kerala,field,Kochi Tuskers Kerala
+501259,2011,2011-05-16,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Deccan Chargers,field,Deccan Chargers
+501260,2011,2011-05-17,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Punjab Kings,bat,Punjab Kings
+501261,2011,2011-05-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+501262,2011,2011-05-19,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Kolkata Knight Riders,field,Kolkata Knight Riders
+501263,2011,2011-05-20,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Rajasthan Royals
+501264,2011,2011-05-21,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Punjab Kings,field,Deccan Chargers
+501266,2011,2011-05-22,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+501267,2011,2011-05-22,Kolkata,"Eden Gardens, Kolkata",Mumbai Indians,field,Mumbai Indians
+501268,2011,2011-05-24,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+501269,2011,2011-05-25,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+501270,2011,2011-05-27,Chennai,MA Chidambaram Stadium,Mumbai Indians,field,Royal Challengers Bengaluru
+501271,2011,2011-05-28,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+548306,2012,2012-04-04,Chennai,MA Chidambaram Stadium,Mumbai Indians,field,Mumbai Indians
+548307,2012,2012-04-05,Kolkata,"Eden Gardens, Kolkata",Delhi Capitals,field,Delhi Capitals
+548308,2012,2012-04-06,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Pune Warriors
+548309,2012,2012-04-06,Jaipur,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,field,Rajasthan Royals
+548310,2012,2012-04-07,Bangalore,"M Chinnaswamy Stadium, Bangalore",Delhi Capitals,field,Royal Challengers Bengaluru
+548311,2012,2012-04-07,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Deccan Chargers,field,Chennai Super Kings
+548312,2012,2012-04-08,Jaipur,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,field,Rajasthan Royals
+548313,2012,2012-04-08,Pune,"Subrata Roy Sahara Stadium, Pune",Pune Warriors,bat,Pune Warriors
+548314,2012,2012-04-09,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Deccan Chargers,bat,Mumbai Indians
+548315,2012,2012-04-10,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Kolkata Knight Riders
+548316,2012,2012-04-10,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Delhi Capitals
+548317,2012,2012-04-11,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Mumbai Indians
+548318,2012,2012-04-12,Chennai,MA Chidambaram Stadium,Royal Challengers Bengaluru,bat,Chennai Super Kings
+548319,2012,2012-04-12,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+548320,2012,2012-04-13,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,bat,Kolkata Knight Riders
+548322,2012,2012-04-14,Pune,"Subrata Roy Sahara Stadium, Pune",Chennai Super Kings,bat,Pune Warriors
+548323,2012,2012-04-15,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Punjab Kings
+548324,2012,2012-04-15,Bangalore,"M Chinnaswamy Stadium, Bangalore",Rajasthan Royals,bat,Rajasthan Royals
+548325,2012,2012-04-16,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Delhi Capitals
+548326,2012,2012-04-17,Jaipur,"Sawai Mansingh Stadium, Jaipur",Deccan Chargers,bat,Rajasthan Royals
+548327,2012,2012-04-17,Bangalore,"M Chinnaswamy Stadium, Bangalore",Pune Warriors,bat,Royal Challengers Bengaluru
+548328,2012,2012-04-18,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,bat,Kolkata Knight Riders
+548321,2012,2012-04-19,Delhi,"Feroz Shah Kotla, Delhi",Deccan Chargers,bat,Delhi Capitals
+548330,2012,2012-04-19,Chennai,MA Chidambaram Stadium,Pune Warriors,field,Chennai Super Kings
+548331,2012,2012-04-20,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+548332,2012,2012-04-21,Chennai,MA Chidambaram Stadium,Rajasthan Royals,bat,Chennai Super Kings
+548333,2012,2012-04-21,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Pune Warriors
+548334,2012,2012-04-22,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Punjab Kings
+548335,2012,2012-04-22,Cuttack,"Barabati Stadium, Cuttack",Kolkata Knight Riders,field,Kolkata Knight Riders
+548336,2012,2012-04-23,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Royal Challengers Bengaluru
+548337,2012,2012-04-24,Pune,"Subrata Roy Sahara Stadium, Pune",Pune Warriors,bat,Delhi Capitals
+548339,2012,2012-04-25,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,bat,Mumbai Indians
+548341,2012,2012-04-26,Pune,"Subrata Roy Sahara Stadium, Pune",Deccan Chargers,bat,Deccan Chargers
+548342,2012,2012-04-27,Delhi,"Feroz Shah Kotla, Delhi",Mumbai Indians,field,Delhi Capitals
+548343,2012,2012-04-28,Chennai,MA Chidambaram Stadium,Punjab Kings,bat,Punjab Kings
+548344,2012,2012-04-28,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+548345,2012,2012-04-29,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+548346,2012,2012-04-29,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+548347,2012,2012-04-30,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Kolkata Knight Riders
+548348,2012,2012-05-01,Cuttack,"Barabati Stadium, Cuttack",Deccan Chargers,bat,Deccan Chargers
+548349,2012,2012-05-01,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Delhi Capitals
+548350,2012,2012-05-02,Bangalore,"M Chinnaswamy Stadium, Bangalore",Punjab Kings,field,Punjab Kings
+548351,2012,2012-05-03,Pune,"Subrata Roy Sahara Stadium, Pune",Mumbai Indians,bat,Mumbai Indians
+548352,2012,2012-05-04,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+548353,2012,2012-05-05,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+548354,2012,2012-05-05,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Rajasthan Royals,bat,Rajasthan Royals
+548355,2012,2012-05-06,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+548356,2012,2012-05-06,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+548357,2012,2012-05-07,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Kolkata Knight Riders
+548358,2012,2012-05-08,Pune,"Subrata Roy Sahara Stadium, Pune",Pune Warriors,bat,Rajasthan Royals
+548359,2012,2012-05-08,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,field,Punjab Kings
+548360,2012,2012-05-09,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+548329,2012,2012-05-10,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Deccan Chargers,bat,Delhi Capitals
+548361,2012,2012-05-10,Jaipur,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,field,Chennai Super Kings
+548362,2012,2012-05-11,Pune,"Subrata Roy Sahara Stadium, Pune",Pune Warriors,field,Royal Challengers Bengaluru
+548363,2012,2012-05-12,Kolkata,"Eden Gardens, Kolkata",Mumbai Indians,bat,Mumbai Indians
+548364,2012,2012-05-12,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+548365,2012,2012-05-13,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Rajasthan Royals
+548366,2012,2012-05-13,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Deccan Chargers,bat,Punjab Kings
+548367,2012,2012-05-14,Bangalore,"M Chinnaswamy Stadium, Bangalore",Mumbai Indians,field,Mumbai Indians
+548368,2012,2012-05-14,Kolkata,"Eden Gardens, Kolkata",Chennai Super Kings,field,Chennai Super Kings
+548369,2012,2012-05-15,Delhi,"Feroz Shah Kotla, Delhi",Punjab Kings,bat,Delhi Capitals
+548370,2012,2012-05-16,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Kolkata Knight Riders
+548371,2012,2012-05-17,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Punjab Kings,field,Punjab Kings
+548372,2012,2012-05-17,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Royal Challengers Bengaluru
+548373,2012,2012-05-18,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Rajasthan Royals,bat,Deccan Chargers
+548374,2012,2012-05-19,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Delhi Capitals,field,Delhi Capitals
+548375,2012,2012-05-19,Pune,"Subrata Roy Sahara Stadium, Pune",Kolkata Knight Riders,bat,Kolkata Knight Riders
+548376,2012,2012-05-20,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,field,Deccan Chargers
+548377,2012,2012-05-20,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Mumbai Indians
+548378,2012,2012-05-22,Pune,"Subrata Roy Sahara Stadium, Pune",Kolkata Knight Riders,bat,Kolkata Knight Riders
+548379,2012,2012-05-23,Bangalore,"M Chinnaswamy Stadium, Bangalore",Mumbai Indians,field,Chennai Super Kings
+548380,2012,2012-05-25,Chennai,MA Chidambaram Stadium,Delhi Capitals,field,Chennai Super Kings
+548381,2012,2012-05-27,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Kolkata Knight Riders
+597998,2013,2013-04-03,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+597999,2013,2013-04-04,Bangalore,"M Chinnaswamy Stadium, Bangalore",Mumbai Indians,field,Royal Challengers Bengaluru
+598000,2013,2013-04-05,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Pune Warriors,field,Sunrisers Hyderabad
+598001,2013,2013-04-06,Delhi,"Feroz Shah Kotla, Delhi",Rajasthan Royals,bat,Rajasthan Royals
+598002,2013,2013-04-06,Chennai,MA Chidambaram Stadium,Mumbai Indians,bat,Mumbai Indians
+598003,2013,2013-04-07,Pune,"Maharashtra Cricket Association Stadium, Pune",Pune Warriors,bat,Punjab Kings
+598004,2013,2013-04-07,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,bat,
+598005,2013,2013-04-08,Jaipur,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,field,Rajasthan Royals
+598006,2013,2013-04-09,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+598048,2013,2013-04-09,Bangalore,"M Chinnaswamy Stadium, Bangalore",Sunrisers Hyderabad,bat,Royal Challengers Bengaluru
+598007,2013,2013-04-10,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Chennai Super Kings,field,Chennai Super Kings
+598008,2013,2013-04-11,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+598009,2013,2013-04-11,Pune,"Maharashtra Cricket Association Stadium, Pune",Rajasthan Royals,bat,Pune Warriors
+598010,2013,2013-04-12,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Sunrisers Hyderabad
+598011,2013,2013-04-13,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+598012,2013,2013-04-13,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+598013,2013,2013-04-14,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+598014,2013,2013-04-14,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+598015,2013,2013-04-15,Chennai,MA Chidambaram Stadium,Pune Warriors,bat,Pune Warriors
+598016,2013,2013-04-16,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Kolkata Knight Riders,field,Punjab Kings
+598017,2013,2013-04-16,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,
+598018,2013,2013-04-17,Pune,"Maharashtra Cricket Association Stadium, Pune",Pune Warriors,field,Sunrisers Hyderabad
+598019,2013,2013-04-17,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Rajasthan Royals
+598020,2013,2013-04-18,Delhi,"Feroz Shah Kotla, Delhi",Chennai Super Kings,bat,Chennai Super Kings
+598021,2013,2013-04-19,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,bat,Sunrisers Hyderabad
+598022,2013,2013-04-20,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Chennai Super Kings
+598023,2013,2013-04-20,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+598024,2013,2013-04-21,Delhi,"Feroz Shah Kotla, Delhi",Mumbai Indians,bat,Delhi Capitals
+598025,2013,2013-04-21,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+598026,2013,2013-04-22,Chennai,MA Chidambaram Stadium,Rajasthan Royals,bat,Chennai Super Kings
+598027,2013,2013-04-23,Bangalore,"M Chinnaswamy Stadium, Bangalore",Pune Warriors,field,Royal Challengers Bengaluru
+598059,2013,2013-04-23,Delhi,"Feroz Shah Kotla, Delhi",Punjab Kings,field,Punjab Kings
+598029,2013,2013-04-24,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Mumbai Indians
+598030,2013,2013-04-25,Chennai,MA Chidambaram Stadium,Sunrisers Hyderabad,bat,Chennai Super Kings
+598031,2013,2013-04-26,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,bat,Kolkata Knight Riders
+598032,2013,2013-04-27,Jaipur,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,bat,Rajasthan Royals
+598033,2013,2013-04-27,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+598034,2013,2013-04-28,Chennai,MA Chidambaram Stadium,Kolkata Knight Riders,field,Chennai Super Kings
+598035,2013,2013-04-28,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Pune Warriors,field,Delhi Capitals
+598036,2013,2013-04-29,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+598037,2013,2013-04-29,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+598038,2013,2013-04-30,Pune,"Maharashtra Cricket Association Stadium, Pune",Chennai Super Kings,bat,Chennai Super Kings
+598039,2013,2013-05-01,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,bat,Sunrisers Hyderabad
+598040,2013,2013-05-01,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Kolkata Knight Riders,bat,Delhi Capitals
+598041,2013,2013-05-02,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+598042,2013,2013-05-02,Pune,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+598043,2013,2013-05-03,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,bat,Kolkata Knight Riders
+598044,2013,2013-05-04,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Delhi Capitals,bat,Sunrisers Hyderabad
+598046,2013,2013-05-05,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+598047,2013,2013-05-05,Jaipur,"Sawai Mansingh Stadium, Jaipur",Pune Warriors,bat,Rajasthan Royals
+598064,2013,2013-05-06,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+598049,2013,2013-05-07,Jaipur,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,bat,Rajasthan Royals
+598050,2013,2013-05-07,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+598051,2013,2013-05-08,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Chennai Super Kings
+598052,2013,2013-05-09,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Rajasthan Royals,field,Rajasthan Royals
+598053,2013,2013-05-09,Pune,"Maharashtra Cricket Association Stadium, Pune",Kolkata Knight Riders,bat,Kolkata Knight Riders
+598054,2013,2013-05-10,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Royal Challengers Bengaluru
+598055,2013,2013-05-11,Pune,"Maharashtra Cricket Association Stadium, Pune",Pune Warriors,bat,Mumbai Indians
+598056,2013,2013-05-11,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Sunrisers Hyderabad
+598057,2013,2013-05-12,Ranchi,"JSCA International Stadium Complex, Ranchi",Kolkata Knight Riders,field,Kolkata Knight Riders
+598058,2013,2013-05-12,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+598060,2013,2013-05-13,Mumbai,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,bat,Mumbai Indians
+598045,2013,2013-05-14,Bangalore,"M Chinnaswamy Stadium, Bangalore",Punjab Kings,field,Punjab Kings
+598062,2013,2013-05-14,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+598061,2013,2013-05-15,Ranchi,"JSCA International Stadium Complex, Ranchi",Kolkata Knight Riders,field,Pune Warriors
+598063,2013,2013-05-15,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Mumbai Indians
+598028,2013,2013-05-16,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Delhi Capitals,field,Punjab Kings
+598065,2013,2013-05-17,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+598066,2013,2013-05-18,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Mumbai Indians,field,Punjab Kings
+598068,2013,2013-05-18,Bangalore,"M Chinnaswamy Stadium, Bangalore",Chennai Super Kings,field,Royal Challengers Bengaluru
+598067,2013,2013-05-19,Pune,"Maharashtra Cricket Association Stadium, Pune",Pune Warriors,bat,Pune Warriors
+598069,2013,2013-05-19,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Kolkata Knight Riders,bat,Sunrisers Hyderabad
+598070,2013,2013-05-21,Delhi,"Feroz Shah Kotla, Delhi",Chennai Super Kings,bat,Chennai Super Kings
+598071,2013,2013-05-22,Delhi,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,bat,Rajasthan Royals
+598072,2013,2013-05-24,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,bat,Mumbai Indians
+598073,2013,2013-05-26,Kolkata,"Eden Gardens, Kolkata",Mumbai Indians,bat,Mumbai Indians
+729279,2014,2014-04-16,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,bat,Kolkata Knight Riders
+729281,2014,2014-04-17,Unknown,Sharjah Cricket Stadium,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+729283,2014,2014-04-18,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Chennai Super Kings,bat,Punjab Kings
+729285,2014,2014-04-18,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Rajasthan Royals,field,Rajasthan Royals
+729287,2014,2014-04-19,Unknown,Dubai International Cricket Stadium,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+729289,2014,2014-04-19,Unknown,Dubai International Cricket Stadium,Kolkata Knight Riders,bat,Delhi Capitals
+729291,2014,2014-04-20,Unknown,Sharjah Cricket Stadium,Punjab Kings,field,Punjab Kings
+729293,2014,2014-04-21,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Chennai Super Kings,bat,Chennai Super Kings
+729295,2014,2014-04-22,Unknown,Sharjah Cricket Stadium,Sunrisers Hyderabad,field,Punjab Kings
+729297,2014,2014-04-23,Unknown,Dubai International Cricket Stadium,Rajasthan Royals,field,Chennai Super Kings
+729299,2014,2014-04-24,Unknown,Sharjah Cricket Stadium,Royal Challengers Bengaluru,field,Kolkata Knight Riders
+729301,2014,2014-04-25,Unknown,Dubai International Cricket Stadium,Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+729303,2014,2014-04-25,Unknown,Dubai International Cricket Stadium,Mumbai Indians,bat,Chennai Super Kings
+729305,2014,2014-04-26,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Rajasthan Royals,field,Rajasthan Royals
+729307,2014,2014-04-26,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,field,Punjab Kings
+729309,2014,2014-04-27,Unknown,Sharjah Cricket Stadium,Mumbai Indians,bat,Delhi Capitals
+729311,2014,2014-04-27,Unknown,Sharjah Cricket Stadium,Sunrisers Hyderabad,bat,Chennai Super Kings
+729313,2014,2014-04-28,Unknown,Dubai International Cricket Stadium,Punjab Kings,field,Punjab Kings
+729315,2014,2014-04-29,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Rajasthan Royals,bat,
+729317,2014,2014-04-30,Unknown,Dubai International Cricket Stadium,Mumbai Indians,field,Sunrisers Hyderabad
+733971,2014,2014-05-02,Ranchi,"JSCA International Stadium Complex, Ranchi",Chennai Super Kings,bat,Chennai Super Kings
+733973,2014,2014-05-03,Mumbai,"Wankhede Stadium, Mumbai",Punjab Kings,bat,Mumbai Indians
+733975,2014,2014-05-03,Delhi,"Feroz Shah Kotla, Delhi",Rajasthan Royals,field,Rajasthan Royals
+733977,2014,2014-05-04,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+733979,2014,2014-05-05,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Kolkata Knight Riders,field,Rajasthan Royals
+733981,2014,2014-05-05,Delhi,"Feroz Shah Kotla, Delhi",Chennai Super Kings,field,Chennai Super Kings
+733983,2014,2014-05-06,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,field,Mumbai Indians
+733985,2014,2014-05-07,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Kolkata Knight Riders
+733987,2014,2014-05-07,Cuttack,"Barabati Stadium, Cuttack",Chennai Super Kings,field,Punjab Kings
+733989,2014,2014-05-08,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Rajasthan Royals,field,Sunrisers Hyderabad
+733991,2014,2014-05-09,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,field,Punjab Kings
+733995,2014,2014-05-10,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+733997,2014,2014-05-11,Cuttack,"Barabati Stadium, Cuttack",Kolkata Knight Riders,field,Kolkata Knight Riders
+733999,2014,2014-05-11,Bangalore,"M Chinnaswamy Stadium, Bangalore",Royal Challengers Bengaluru,bat,Rajasthan Royals
+734001,2014,2014-05-12,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Mumbai Indians
+734003,2014,2014-05-13,Ranchi,"JSCA International Stadium Complex, Ranchi",Rajasthan Royals,bat,Chennai Super Kings
+734005,2014,2014-05-13,Bangalore,"M Chinnaswamy Stadium, Bangalore",Delhi Capitals,field,Royal Challengers Bengaluru
+734007,2014,2014-05-14,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,field,Punjab Kings
+734009,2014,2014-05-14,Cuttack,"Barabati Stadium, Cuttack",Kolkata Knight Riders,field,Kolkata Knight Riders
+734011,2014,2014-05-15,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Delhi Capitals,field,Rajasthan Royals
+734013,2014,2014-05-18,Ranchi,"JSCA International Stadium Complex, Ranchi",Chennai Super Kings,bat,Royal Challengers Bengaluru
+734015,2014,2014-05-18,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Kolkata Knight Riders
+734017,2014,2014-05-19,Ahmedabad,"Sardar Patel Stadium, Motera, Ahmedabad",Mumbai Indians,bat,Mumbai Indians
+734019,2014,2014-05-19,Delhi,"Feroz Shah Kotla, Delhi",Punjab Kings,field,Punjab Kings
+734021,2014,2014-05-20,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,bat,Sunrisers Hyderabad
+734023,2014,2014-05-20,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+734025,2014,2014-05-21,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Mumbai Indians,field,Mumbai Indians
+734027,2014,2014-05-22,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Kolkata Knight Riders
+734029,2014,2014-05-22,Ranchi,"JSCA International Stadium Complex, Ranchi",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+734031,2014,2014-05-23,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Mumbai Indians
+734033,2014,2014-05-23,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Rajasthan Royals,field,Punjab Kings
+734035,2014,2014-05-24,Bangalore,"M Chinnaswamy Stadium, Bangalore",Chennai Super Kings,field,Chennai Super Kings
+734037,2014,2014-05-24,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+734039,2014,2014-05-25,Chandigarh,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+734041,2014,2014-05-25,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+734043,2014,2014-05-27,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,field,Kolkata Knight Riders
+734045,2014,2014-05-28,Mumbai,"Brabourne Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+734047,2014,2014-05-30,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Punjab Kings
+734049,2014,2014-06-01,Bangalore,"M Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,field,Kolkata Knight Riders
+829705,2015,2015-04-08,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+829707,2015,2015-04-09,Chennai,MA Chidambaram Stadium,Delhi Capitals,field,Chennai Super Kings
+829709,2015,2015-04-10,Pune,"Maharashtra Cricket Association Stadium, Pune",Punjab Kings,field,Rajasthan Royals
+829711,2015,2015-04-11,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+829713,2015,2015-04-11,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+829715,2015,2015-04-12,Delhi,"Feroz Shah Kotla, Delhi",Rajasthan Royals,field,Rajasthan Royals
+829717,2015,2015-04-12,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Punjab Kings
+829719,2015,2015-04-13,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+829721,2015,2015-04-14,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,bat,Rajasthan Royals
+829725,2015,2015-04-15,Pune,"Maharashtra Cricket Association Stadium, Pune",Punjab Kings,bat,Delhi Capitals
+829727,2015,2015-04-16,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Rajasthan Royals,field,Rajasthan Royals
+829729,2015,2015-04-17,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Chennai Super Kings
+829731,2015,2015-04-18,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Delhi Capitals,bat,Delhi Capitals
+829733,2015,2015-04-18,Pune,"Maharashtra Cricket Association Stadium, Pune",Kolkata Knight Riders,field,Kolkata Knight Riders
+829735,2015,2015-04-19,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Chennai Super Kings,bat,Rajasthan Royals
+829737,2015,2015-04-19,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Mumbai Indians
+829739,2015,2015-04-20,Delhi,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,field,Kolkata Knight Riders
+829741,2015,2015-04-21,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Punjab Kings,field,
+829745,2015,2015-04-22,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Chennai Super Kings
+829747,2015,2015-04-23,Delhi,"Feroz Shah Kotla, Delhi",Mumbai Indians,field,Delhi Capitals
+829749,2015,2015-04-24,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+829751,2015,2015-04-25,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+829753,2015,2015-04-25,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+829757,2015,2015-04-26,Delhi,"Feroz Shah Kotla, Delhi",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+829759,2015,2015-04-27,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Sunrisers Hyderabad
+829765,2015,2015-04-28,Chennai,MA Chidambaram Stadium,Kolkata Knight Riders,field,Chennai Super Kings
+829723,2015,2015-04-30,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+829767,2015,2015-05-01,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Delhi Capitals
+829769,2015,2015-05-01,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Mumbai Indians
+829771,2015,2015-05-02,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+829773,2015,2015-05-02,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Chennai Super Kings,field,Sunrisers Hyderabad
+829775,2015,2015-05-03,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Mumbai Indians,bat,Mumbai Indians
+829777,2015,2015-05-03,Mumbai,"Brabourne Stadium, Mumbai",Delhi Capitals,field,Rajasthan Royals
+829779,2015,2015-05-04,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+829781,2015,2015-05-04,Kolkata,"Eden Gardens, Kolkata",Sunrisers Hyderabad,field,Kolkata Knight Riders
+829783,2015,2015-05-05,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,bat,Mumbai Indians
+829785,2015,2015-05-06,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Punjab Kings,field,Royal Challengers Bengaluru
+829761,2015,2015-05-07,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+829787,2015,2015-05-07,Mumbai,"Brabourne Stadium, Mumbai",Rajasthan Royals,field,Sunrisers Hyderabad
+829789,2015,2015-05-08,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Mumbai Indians
+829791,2015,2015-05-09,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,bat,Kolkata Knight Riders
+829793,2015,2015-05-09,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+829795,2015,2015-05-10,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+829797,2015,2015-05-10,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+829799,2015,2015-05-11,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+829801,2015,2015-05-12,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Chennai Super Kings,bat,Delhi Capitals
+829803,2015,2015-05-13,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Royal Challengers Bengaluru,field,Punjab Kings
+829805,2015,2015-05-14,Mumbai,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,field,Mumbai Indians
+829809,2015,2015-05-16,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,bat,Chennai Super Kings
+829811,2015,2015-05-16,Mumbai,"Brabourne Stadium, Mumbai",Rajasthan Royals,bat,Rajasthan Royals
+829815,2015,2015-05-17,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Mumbai Indians
+829817,2015,2015-05-19,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Mumbai Indians
+829819,2015,2015-05-20,Pune,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+829821,2015,2015-05-22,Ranchi,"JSCA International Stadium Complex, Ranchi",Chennai Super Kings,field,Chennai Super Kings
+829823,2015,2015-05-24,Kolkata,"Eden Gardens, Kolkata",Chennai Super Kings,field,Mumbai Indians
+980901,2016,2016-04-09,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Rising Pune Supergiant
+980903,2016,2016-04-10,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+980905,2016,2016-04-11,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Gujarat Lions,field,Gujarat Lions
+980907,2016,2016-04-12,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Sunrisers Hyderabad,field,Royal Challengers Bengaluru
+980909,2016,2016-04-13,Kolkata,"Eden Gardens, Kolkata",Mumbai Indians,field,Mumbai Indians
+980911,2016,2016-04-14,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Rising Pune Supergiant,bat,Gujarat Lions
+980913,2016,2016-04-15,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Delhi Capitals
+980915,2016,2016-04-16,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Kolkata Knight Riders
+980917,2016,2016-04-16,Mumbai,"Wankhede Stadium, Mumbai",Gujarat Lions,field,Gujarat Lions
+980919,2016,2016-04-17,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Rising Pune Supergiant,bat,Punjab Kings
+980921,2016,2016-04-17,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Delhi Capitals,field,Delhi Capitals
+980923,2016,2016-04-18,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+980925,2016,2016-04-19,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Kolkata Knight Riders,field,Kolkata Knight Riders
+980927,2016,2016-04-20,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+980929,2016,2016-04-21,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+980931,2016,2016-04-22,Pune,"Maharashtra Cricket Association Stadium, Pune",Rising Pune Supergiant,field,Royal Challengers Bengaluru
+980933,2016,2016-04-23,Delhi,"Feroz Shah Kotla, Delhi",Mumbai Indians,field,Delhi Capitals
+980935,2016,2016-04-23,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+980937,2016,2016-04-24,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Royal Challengers Bengaluru,bat,Gujarat Lions
+980939,2016,2016-04-24,Pune,"Maharashtra Cricket Association Stadium, Pune",Kolkata Knight Riders,field,Kolkata Knight Riders
+980941,2016,2016-04-25,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Mumbai Indians
+980945,2016,2016-04-27,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Gujarat Lions
+980947,2016,2016-04-28,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+980949,2016,2016-04-29,Pune,"Maharashtra Cricket Association Stadium, Pune",Gujarat Lions,field,Gujarat Lions
+980951,2016,2016-04-30,Delhi,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,field,Delhi Capitals
+980953,2016,2016-04-30,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,field,Sunrisers Hyderabad
+980955,2016,2016-05-01,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Gujarat Lions,field,Punjab Kings
+980957,2016,2016-05-01,Pune,"Maharashtra Cricket Association Stadium, Pune",Mumbai Indians,field,Mumbai Indians
+980959,2016,2016-05-02,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Kolkata Knight Riders,field,Kolkata Knight Riders
+980961,2016,2016-05-03,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Delhi Capitals,field,Delhi Capitals
+980963,2016,2016-05-04,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,field,Kolkata Knight Riders
+980965,2016,2016-05-05,Delhi,"Feroz Shah Kotla, Delhi",Rising Pune Supergiant,field,Rising Pune Supergiant
+980967,2016,2016-05-06,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+980969,2016,2016-05-07,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+980971,2016,2016-05-07,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Delhi Capitals,field,Punjab Kings
+980973,2016,2016-05-08,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Mumbai Indians,field,Sunrisers Hyderabad
+980975,2016,2016-05-08,Kolkata,"Eden Gardens, Kolkata",Gujarat Lions,field,Gujarat Lions
+980977,2016,2016-05-09,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Royal Challengers Bengaluru
+980979,2016,2016-05-10,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+980981,2016,2016-05-11,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Mumbai Indians,field,Mumbai Indians
+980983,2016,2016-05-12,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Delhi Capitals,field,Delhi Capitals
+980985,2016,2016-05-13,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Mumbai Indians,bat,Punjab Kings
+980987,2016,2016-05-14,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Gujarat Lions,field,Royal Challengers Bengaluru
+980991,2016,2016-05-15,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,bat,Sunrisers Hyderabad
+980993,2016,2016-05-15,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Delhi Capitals,field,Mumbai Indians
+980995,2016,2016-05-16,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+981001,2016,2016-05-19,Kanpur,"Green Park, Kanpur",Gujarat Lions,field,Gujarat Lions
+981003,2016,2016-05-20,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Delhi Capitals,field,Delhi Capitals
+981005,2016,2016-05-21,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Punjab Kings,bat,Rising Pune Supergiant
+981007,2016,2016-05-21,Kanpur,"Green Park, Kanpur",Gujarat Lions,field,Gujarat Lions
+981009,2016,2016-05-22,Kolkata,"Eden Gardens, Kolkata",Sunrisers Hyderabad,field,Kolkata Knight Riders
+981011,2016,2016-05-22,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+981013,2016,2016-05-24,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+981015,2016,2016-05-25,Delhi,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,field,Sunrisers Hyderabad
+981017,2016,2016-05-27,Delhi,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+981019,2016,2016-05-29,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1082591,2017,2017-04-05,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,field,Sunrisers Hyderabad
+1082592,2017,2017-04-06,Pune,"Maharashtra Cricket Association Stadium, Pune",Rising Pune Supergiant,field,Rising Pune Supergiant
+1082593,2017,2017-04-07,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Kolkata Knight Riders,field,Kolkata Knight Riders
+1082594,2017,2017-04-08,Indore,"Holkar Cricket Stadium, Indore",Punjab Kings,field,Punjab Kings
+1082595,2017,2017-04-08,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1082596,2017,2017-04-09,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1082597,2017,2017-04-09,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1082598,2017,2017-04-10,Indore,"Holkar Cricket Stadium, Indore",Royal Challengers Bengaluru,bat,Punjab Kings
+1082599,2017,2017-04-11,Pune,"Maharashtra Cricket Association Stadium, Pune",Rising Pune Supergiant,field,Delhi Capitals
+1082600,2017,2017-04-12,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1082601,2017,2017-04-13,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1082602,2017,2017-04-14,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Mumbai Indians,field,Mumbai Indians
+1082603,2017,2017-04-14,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Gujarat Lions,field,Gujarat Lions
+1082604,2017,2017-04-15,Kolkata,"Eden Gardens, Kolkata",Sunrisers Hyderabad,field,Kolkata Knight Riders
+1082605,2017,2017-04-15,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+1082606,2017,2017-04-16,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1082607,2017,2017-04-16,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Rising Pune Supergiant
+1082608,2017,2017-04-17,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Kolkata Knight Riders
+1082609,2017,2017-04-17,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,field,Sunrisers Hyderabad
+1082610,2017,2017-04-18,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Gujarat Lions,field,Royal Challengers Bengaluru
+1082611,2017,2017-04-19,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1082612,2017,2017-04-20,Indore,"Holkar Cricket Stadium, Indore",Mumbai Indians,field,Mumbai Indians
+1082613,2017,2017-04-21,Kolkata,"Eden Gardens, Kolkata",Gujarat Lions,field,Gujarat Lions
+1082614,2017,2017-04-22,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Mumbai Indians
+1082615,2017,2017-04-22,Pune,"Maharashtra Cricket Association Stadium, Pune",Rising Pune Supergiant,field,Rising Pune Supergiant
+1082616,2017,2017-04-23,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Gujarat Lions,field,Punjab Kings
+1082617,2017,2017-04-23,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Kolkata Knight Riders
+1082618,2017,2017-04-24,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Rising Pune Supergiant
+1082620,2017,2017-04-26,Pune,"Maharashtra Cricket Association Stadium, Pune",Kolkata Knight Riders,field,Kolkata Knight Riders
+1082621,2017,2017-04-27,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Gujarat Lions,field,Gujarat Lions
+1082622,2017,2017-04-28,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1082623,2017,2017-04-28,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Sunrisers Hyderabad
+1082624,2017,2017-04-29,Pune,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bengaluru,field,Rising Pune Supergiant
+1082625,2017,2017-04-29,Rajkot,"Saurashtra Cricket Association Stadium, Rajkot",Gujarat Lions,bat,
+1082626,2017,2017-04-30,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+1082627,2017,2017-04-30,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Kolkata Knight Riders,field,Sunrisers Hyderabad
+1082628,2017,2017-05-01,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,bat,Mumbai Indians
+1082629,2017,2017-05-01,Pune,"Maharashtra Cricket Association Stadium, Pune",Rising Pune Supergiant,field,Rising Pune Supergiant
+1082630,2017,2017-05-02,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Delhi Capitals
+1082631,2017,2017-05-03,Kolkata,"Eden Gardens, Kolkata",Rising Pune Supergiant,field,Rising Pune Supergiant
+1082632,2017,2017-05-04,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Delhi Capitals
+1082633,2017,2017-05-05,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Punjab Kings
+1082634,2017,2017-05-06,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Rising Pune Supergiant
+1082635,2017,2017-05-06,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Mumbai Indians
+1082636,2017,2017-05-07,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Kolkata Knight Riders,field,Kolkata Knight Riders
+1082637,2017,2017-05-07,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Gujarat Lions,field,Gujarat Lions
+1082638,2017,2017-05-08,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,bat,Sunrisers Hyderabad
+1082639,2017,2017-05-09,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Kolkata Knight Riders,field,Punjab Kings
+1082640,2017,2017-05-10,Kanpur,"Green Park, Kanpur",Delhi Capitals,field,Delhi Capitals
+1082641,2017,2017-05-11,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Punjab Kings
+1082642,2017,2017-05-12,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+1082643,2017,2017-05-13,Kanpur,"Green Park, Kanpur",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1082644,2017,2017-05-13,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Mumbai Indians
+1082645,2017,2017-05-14,Pune,"Maharashtra Cricket Association Stadium, Pune",Rising Pune Supergiant,field,Rising Pune Supergiant
+1082646,2017,2017-05-14,Delhi,"Feroz Shah Kotla, Delhi",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1082647,2017,2017-05-16,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Rising Pune Supergiant
+1082649,2017,2017-05-19,Bangalore,"M Chinnaswamy Stadium, Bengaluru",Mumbai Indians,field,Mumbai Indians
+1082650,2017,2017-05-21,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,bat,Mumbai Indians
+1136561,2018,2018-04-07,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+1136562,2018,2018-04-08,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+1136563,2018,2018-04-08,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1136564,2018,2018-04-09,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1136565,2018,2018-04-10,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1136567,2018,2018-04-12,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1136568,2018,2018-04-13,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1136569,2018,2018-04-14,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Delhi Capitals
+1136570,2018,2018-04-14,Kolkata,"Eden Gardens, Kolkata",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1136571,2018,2018-04-15,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Rajasthan Royals
+1136572,2018,2018-04-15,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Chennai Super Kings,field,Punjab Kings
+1136573,2018,2018-04-16,Kolkata,"Eden Gardens, Kolkata",Delhi Capitals,field,Kolkata Knight Riders
+1136574,2018,2018-04-17,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,field,Mumbai Indians
+1136575,2018,2018-04-18,Jaipur,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,field,Kolkata Knight Riders
+1136576,2018,2018-04-19,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,bat,Punjab Kings
+1136577,2018,2018-04-20,Pune,"Maharashtra Cricket Association Stadium, Pune",Rajasthan Royals,field,Chennai Super Kings
+1136579,2018,2018-04-21,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1136580,2018,2018-04-22,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Chennai Super Kings
+1136581,2018,2018-04-22,Jaipur,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,bat,Rajasthan Royals
+1136582,2018,2018-04-23,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Punjab Kings
+1136583,2018,2018-04-24,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Sunrisers Hyderabad
+1136584,2018,2018-04-25,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Chennai Super Kings,field,Chennai Super Kings
+1136585,2018,2018-04-26,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,field,Sunrisers Hyderabad
+1136586,2018,2018-04-27,Delhi,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,field,Delhi Capitals
+1136587,2018,2018-04-28,Pune,"Maharashtra Cricket Association Stadium, Pune",Mumbai Indians,field,Mumbai Indians
+1136588,2018,2018-04-29,Jaipur,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1136589,2018,2018-04-29,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Kolkata Knight Riders,field,Kolkata Knight Riders
+1136590,2018,2018-04-30,Pune,"Maharashtra Cricket Association Stadium, Pune",Delhi Capitals,field,Chennai Super Kings
+1136591,2018,2018-05-01,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Mumbai Indians,field,Royal Challengers Bengaluru
+1136593,2018,2018-05-03,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1136594,2018,2018-05-04,Indore,"Holkar Cricket Stadium, Indore",Mumbai Indians,field,Mumbai Indians
+1136595,2018,2018-05-05,Pune,"Maharashtra Cricket Association Stadium, Pune",Chennai Super Kings,field,Chennai Super Kings
+1136596,2018,2018-05-05,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Delhi Capitals,bat,Sunrisers Hyderabad
+1136597,2018,2018-05-06,Mumbai,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,field,Mumbai Indians
+1136598,2018,2018-05-06,Indore,"Holkar Cricket Stadium, Indore",Punjab Kings,field,Punjab Kings
+1136599,2018,2018-05-07,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,field,Sunrisers Hyderabad
+1136600,2018,2018-05-08,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Rajasthan Royals
+1136601,2018,2018-05-09,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Mumbai Indians
+1136602,2018,2018-05-10,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Sunrisers Hyderabad
+1136603,2018,2018-05-11,Jaipur,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,bat,Rajasthan Royals
+1136604,2018,2018-05-12,Indore,"Holkar Cricket Stadium, Indore",Punjab Kings,field,Kolkata Knight Riders
+1136605,2018,2018-05-12,Delhi,"Feroz Shah Kotla, Delhi",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1136606,2018,2018-05-13,Pune,"Maharashtra Cricket Association Stadium, Pune",Chennai Super Kings,field,Chennai Super Kings
+1136607,2018,2018-05-13,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Rajasthan Royals
+1136608,2018,2018-05-14,Indore,"Holkar Cricket Stadium, Indore",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1136609,2018,2018-05-15,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1136610,2018,2018-05-16,Mumbai,"Wankhede Stadium, Mumbai",Punjab Kings,field,Mumbai Indians
+1136611,2018,2018-05-17,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Sunrisers Hyderabad,field,Royal Challengers Bengaluru
+1136612,2018,2018-05-18,Delhi,"Feroz Shah Kotla, Delhi",Chennai Super Kings,field,Delhi Capitals
+1136613,2018,2018-05-19,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Rajasthan Royals
+1136614,2018,2018-05-19,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Kolkata Knight Riders
+1136615,2018,2018-05-20,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+1136616,2018,2018-05-20,Pune,"Maharashtra Cricket Association Stadium, Pune",Chennai Super Kings,field,Chennai Super Kings
+1136617,2018,2018-05-22,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+1136618,2018,2018-05-23,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,field,Kolkata Knight Riders
+1136619,2018,2018-05-25,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Sunrisers Hyderabad
+1136620,2018,2018-05-27,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+1175356,2019,2019-03-23,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1175357,2019,2019-03-24,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1175358,2019,2019-03-24,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Delhi Capitals
+1175359,2019,2019-03-25,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Punjab Kings
+1175360,2019,2019-03-26,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Chennai Super Kings
+1175361,2019,2019-03-27,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,field,Kolkata Knight Riders
+1175362,2019,2019-03-28,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Mumbai Indians
+1175363,2019,2019-03-29,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Rajasthan Royals,bat,Sunrisers Hyderabad
+1175364,2019,2019-03-30,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+1175365,2019,2019-03-30,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,
+1175366,2019,2019-03-31,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,field,Sunrisers Hyderabad
+1175367,2019,2019-03-31,Chennai,MA Chidambaram Stadium,Rajasthan Royals,field,Chennai Super Kings
+1175368,2019,2019-04-01,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Delhi Capitals,field,Punjab Kings
+1175369,2019,2019-04-02,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+1175370,2019,2019-04-03,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Mumbai Indians
+1175371,2019,2019-04-04,Delhi,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1175372,2019,2019-04-05,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Kolkata Knight Riders,field,Kolkata Knight Riders
+1178393,2019,2019-04-06,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+1178394,2019,2019-04-06,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Mumbai Indians
+1178395,2019,2019-04-07,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Delhi Capitals,field,Delhi Capitals
+1178396,2019,2019-04-07,Jaipur,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,field,Kolkata Knight Riders
+1178397,2019,2019-04-08,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+1178398,2019,2019-04-09,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1178399,2019,2019-04-10,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1178400,2019,2019-04-11,Jaipur,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,field,Chennai Super Kings
+1178401,2019,2019-04-12,Kolkata,"Eden Gardens, Kolkata",Delhi Capitals,field,Delhi Capitals
+1178402,2019,2019-04-13,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Rajasthan Royals
+1178403,2019,2019-04-13,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1178404,2019,2019-04-14,Kolkata,"Eden Gardens, Kolkata",Chennai Super Kings,field,Chennai Super Kings
+1178405,2019,2019-04-14,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Delhi Capitals
+1178406,2019,2019-04-15,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1178407,2019,2019-04-16,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Rajasthan Royals,field,Punjab Kings
+1178408,2019,2019-04-17,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Chennai Super Kings,bat,Sunrisers Hyderabad
+1178409,2019,2019-04-18,Delhi,"Feroz Shah Kotla, Delhi",Mumbai Indians,bat,Mumbai Indians
+1178410,2019,2019-04-19,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Royal Challengers Bengaluru
+1178411,2019,2019-04-20,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+1178412,2019,2019-04-20,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,field,Delhi Capitals
+1178413,2019,2019-04-21,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1178414,2019,2019-04-21,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Chennai Super Kings,field,Royal Challengers Bengaluru
+1178415,2019,2019-04-22,Jaipur,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,field,Delhi Capitals
+1178416,2019,2019-04-23,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1178417,2019,2019-04-24,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Punjab Kings,field,Royal Challengers Bengaluru
+1178418,2019,2019-04-25,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,field,Rajasthan Royals
+1178419,2019,2019-04-26,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Mumbai Indians
+1178420,2019,2019-04-27,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+1178421,2019,2019-04-28,Delhi,"Feroz Shah Kotla, Delhi",Delhi Capitals,bat,Delhi Capitals
+1178422,2019,2019-04-28,Kolkata,"Eden Gardens, Kolkata",Mumbai Indians,field,Kolkata Knight Riders
+1178423,2019,2019-04-29,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,field,Sunrisers Hyderabad
+1178425,2019,2019-05-01,Chennai,MA Chidambaram Stadium,Delhi Capitals,field,Chennai Super Kings
+1178426,2019,2019-05-02,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,
+1178427,2019,2019-05-03,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Kolkata Knight Riders,field,Kolkata Knight Riders
+1178428,2019,2019-05-04,Delhi,"Feroz Shah Kotla, Delhi",Rajasthan Royals,bat,Delhi Capitals
+1178429,2019,2019-05-04,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1178430,2019,2019-05-05,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Punjab Kings
+1178431,2019,2019-05-05,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1181764,2019,2019-05-07,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Mumbai Indians
+1181766,2019,2019-05-08,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Delhi Capitals,field,Delhi Capitals
+1181767,2019,2019-05-10,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Chennai Super Kings,field,Chennai Super Kings
+1181768,2019,2019-05-12,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,bat,Mumbai Indians
+1216492,2020/21,2020-09-19,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Chennai Super Kings,field,Chennai Super Kings
+1216493,2020/21,2020-09-20,Unknown,Dubai International Cricket Stadium,Punjab Kings,field,
+1216534,2020/21,2020-09-21,Unknown,Dubai International Cricket Stadium,Sunrisers Hyderabad,field,Royal Challengers Bengaluru
+1216496,2020/21,2020-09-22,Unknown,Sharjah Cricket Stadium,Chennai Super Kings,field,Rajasthan Royals
+1216508,2020/21,2020-09-23,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,field,Mumbai Indians
+1216510,2020/21,2020-09-24,Unknown,Dubai International Cricket Stadium,Royal Challengers Bengaluru,field,Punjab Kings
+1216539,2020/21,2020-09-25,Unknown,Dubai International Cricket Stadium,Chennai Super Kings,field,Delhi Capitals
+1216545,2020/21,2020-09-26,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Sunrisers Hyderabad,bat,Kolkata Knight Riders
+1216527,2020/21,2020-09-27,Unknown,Sharjah Cricket Stadium,Rajasthan Royals,field,Rajasthan Royals
+1216547,2020/21,2020-09-28,Unknown,Dubai International Cricket Stadium,Mumbai Indians,field,
+1216532,2020/21,2020-09-29,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Delhi Capitals,field,Sunrisers Hyderabad
+1216504,2020/21,2020-09-30,Unknown,Dubai International Cricket Stadium,Rajasthan Royals,field,Kolkata Knight Riders
+1216503,2020/21,2020-10-01,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Punjab Kings,field,Mumbai Indians
+1216516,2020/21,2020-10-02,Unknown,Dubai International Cricket Stadium,Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1216514,2020/21,2020-10-03,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Rajasthan Royals,bat,Royal Challengers Bengaluru
+1216515,2020/21,2020-10-03,Unknown,Sharjah Cricket Stadium,Kolkata Knight Riders,field,Delhi Capitals
+1216513,2020/21,2020-10-04,Unknown,Dubai International Cricket Stadium,Punjab Kings,bat,Chennai Super Kings
+1216538,2020/21,2020-10-04,Unknown,Sharjah Cricket Stadium,Mumbai Indians,bat,Mumbai Indians
+1216519,2020/21,2020-10-05,Unknown,Dubai International Cricket Stadium,Royal Challengers Bengaluru,field,Delhi Capitals
+1216511,2020/21,2020-10-06,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Mumbai Indians,bat,Mumbai Indians
+1216501,2020/21,2020-10-07,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,bat,Kolkata Knight Riders
+1216542,2020/21,2020-10-08,Unknown,Dubai International Cricket Stadium,Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1216500,2020/21,2020-10-09,Unknown,Sharjah Cricket Stadium,Rajasthan Royals,field,Delhi Capitals
+1216523,2020/21,2020-10-10,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,bat,Kolkata Knight Riders
+1216525,2020/21,2020-10-10,Unknown,Dubai International Cricket Stadium,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1216507,2020/21,2020-10-11,Unknown,Dubai International Cricket Stadium,Sunrisers Hyderabad,bat,Rajasthan Royals
+1216529,2020/21,2020-10-11,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Delhi Capitals,bat,Mumbai Indians
+1216540,2020/21,2020-10-12,Unknown,Sharjah Cricket Stadium,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1216528,2020/21,2020-10-13,Unknown,Dubai International Cricket Stadium,Chennai Super Kings,bat,Chennai Super Kings
+1216543,2020/21,2020-10-14,Unknown,Dubai International Cricket Stadium,Delhi Capitals,bat,Delhi Capitals
+1216531,2020/21,2020-10-15,Unknown,Sharjah Cricket Stadium,Royal Challengers Bengaluru,bat,Punjab Kings
+1216526,2020/21,2020-10-16,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,bat,Mumbai Indians
+1216509,2020/21,2020-10-17,Unknown,Sharjah Cricket Stadium,Chennai Super Kings,bat,Delhi Capitals
+1216522,2020/21,2020-10-17,Unknown,Dubai International Cricket Stadium,Rajasthan Royals,bat,Royal Challengers Bengaluru
+1216512,2020/21,2020-10-18,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Sunrisers Hyderabad,field,
+1216517,2020/21,2020-10-18,Unknown,Dubai International Cricket Stadium,Mumbai Indians,bat,
+1216533,2020/21,2020-10-19,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Chennai Super Kings,bat,Rajasthan Royals
+1216546,2020/21,2020-10-20,Unknown,Dubai International Cricket Stadium,Delhi Capitals,bat,Punjab Kings
+1216494,2020/21,2020-10-21,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,bat,Royal Challengers Bengaluru
+1216518,2020/21,2020-10-22,Unknown,Dubai International Cricket Stadium,Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1216521,2020/21,2020-10-23,Unknown,Sharjah Cricket Stadium,Mumbai Indians,field,Mumbai Indians
+1216497,2020/21,2020-10-24,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Delhi Capitals,field,Kolkata Knight Riders
+1216498,2020/21,2020-10-24,Unknown,Dubai International Cricket Stadium,Sunrisers Hyderabad,field,Punjab Kings
+1216541,2020/21,2020-10-25,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Mumbai Indians,bat,Rajasthan Royals
+1216544,2020/21,2020-10-25,Unknown,Dubai International Cricket Stadium,Royal Challengers Bengaluru,bat,Chennai Super Kings
+1216520,2020/21,2020-10-26,Unknown,Sharjah Cricket Stadium,Punjab Kings,field,Punjab Kings
+1216524,2020/21,2020-10-27,Unknown,Dubai International Cricket Stadium,Delhi Capitals,field,Sunrisers Hyderabad
+1216499,2020/21,2020-10-28,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Mumbai Indians,field,Mumbai Indians
+1216536,2020/21,2020-10-29,Unknown,Dubai International Cricket Stadium,Chennai Super Kings,field,Chennai Super Kings
+1216537,2020/21,2020-10-30,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Rajasthan Royals,field,Rajasthan Royals
+1216502,2020/21,2020-10-31,Unknown,Sharjah Cricket Stadium,Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1216535,2020/21,2020-10-31,Unknown,Dubai International Cricket Stadium,Mumbai Indians,field,Mumbai Indians
+1216506,2020/21,2020-11-01,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Chennai Super Kings,field,Chennai Super Kings
+1216530,2020/21,2020-11-01,Unknown,Dubai International Cricket Stadium,Rajasthan Royals,field,Kolkata Knight Riders
+1216505,2020/21,2020-11-02,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Delhi Capitals,field,Delhi Capitals
+1216495,2020/21,2020-11-03,Unknown,Sharjah Cricket Stadium,Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1237177,2020/21,2020-11-05,Unknown,Dubai International Cricket Stadium,Delhi Capitals,field,Mumbai Indians
+1237178,2020/21,2020-11-06,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1237180,2020/21,2020-11-08,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Delhi Capitals,bat,Delhi Capitals
+1237181,2020/21,2020-11-10,Unknown,Dubai International Cricket Stadium,Delhi Capitals,bat,Mumbai Indians
+1254058,2021,2021-04-09,Chennai,MA Chidambaram Stadium,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1254059,2021,2021-04-10,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Delhi Capitals
+1254060,2021,2021-04-11,Chennai,MA Chidambaram Stadium,Sunrisers Hyderabad,field,Kolkata Knight Riders
+1254061,2021,2021-04-12,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Punjab Kings
+1254062,2021,2021-04-13,Chennai,MA Chidambaram Stadium,Kolkata Knight Riders,field,Mumbai Indians
+1254063,2021,2021-04-14,Chennai,MA Chidambaram Stadium,Sunrisers Hyderabad,field,Royal Challengers Bengaluru
+1254064,2021,2021-04-15,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Rajasthan Royals
+1254065,2021,2021-04-16,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+1254066,2021,2021-04-17,Chennai,MA Chidambaram Stadium,Mumbai Indians,bat,Mumbai Indians
+1254067,2021,2021-04-18,Chennai,MA Chidambaram Stadium,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1254068,2021,2021-04-18,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Delhi Capitals
+1254069,2021,2021-04-19,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Chennai Super Kings
+1254070,2021,2021-04-20,Chennai,MA Chidambaram Stadium,Mumbai Indians,bat,Delhi Capitals
+1254071,2021,2021-04-21,Chennai,MA Chidambaram Stadium,Punjab Kings,bat,Sunrisers Hyderabad
+1254072,2021,2021-04-21,Mumbai,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,field,Chennai Super Kings
+1254073,2021,2021-04-22,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1254074,2021,2021-04-23,Chennai,MA Chidambaram Stadium,Punjab Kings,field,Punjab Kings
+1254075,2021,2021-04-24,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Rajasthan Royals
+1254076,2021,2021-04-25,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,bat,Chennai Super Kings
+1254077,2021,2021-04-25,Chennai,MA Chidambaram Stadium,Delhi Capitals,bat,
+1254078,2021,2021-04-26,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Kolkata Knight Riders,field,Kolkata Knight Riders
+1254079,2021,2021-04-27,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Delhi Capitals,field,Royal Challengers Bengaluru
+1254080,2021,2021-04-28,Delhi,Arun Jaitley Stadium,Sunrisers Hyderabad,bat,Chennai Super Kings
+1254081,2021,2021-04-29,Delhi,Arun Jaitley Stadium,Mumbai Indians,field,Mumbai Indians
+1254082,2021,2021-04-29,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Delhi Capitals,field,Delhi Capitals
+1254083,2021,2021-04-30,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bengaluru,field,Punjab Kings
+1254084,2021,2021-05-01,Delhi,Arun Jaitley Stadium,Mumbai Indians,field,Mumbai Indians
+1254085,2021,2021-05-02,Delhi,Arun Jaitley Stadium,Sunrisers Hyderabad,field,Rajasthan Royals
+1254086,2021,2021-05-02,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Delhi Capitals,field,Delhi Capitals
+1254104,2021,2021-09-19,Dubai,Dubai International Cricket Stadium,Chennai Super Kings,bat,Chennai Super Kings
+1254087,2021,2021-09-20,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Royal Challengers Bengaluru,bat,Kolkata Knight Riders
+1254111,2021,2021-09-21,Dubai,Dubai International Cricket Stadium,Punjab Kings,field,Rajasthan Royals
+1254105,2021,2021-09-22,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,bat,Delhi Capitals
+1254096,2021,2021-09-23,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,field,Kolkata Knight Riders
+1254113,2021,2021-09-24,Sharjah,Sharjah Cricket Stadium,Chennai Super Kings,field,Chennai Super Kings
+1254097,2021,2021-09-25,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Rajasthan Royals,field,Delhi Capitals
+1254107,2021,2021-09-25,Sharjah,Sharjah Cricket Stadium,Sunrisers Hyderabad,field,Punjab Kings
+1254098,2021,2021-09-26,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Kolkata Knight Riders,bat,Chennai Super Kings
+1254108,2021,2021-09-26,Dubai,Dubai International Cricket Stadium,Mumbai Indians,field,Royal Challengers Bengaluru
+1254100,2021,2021-09-27,Dubai,Dubai International Cricket Stadium,Rajasthan Royals,bat,Sunrisers Hyderabad
+1254092,2021,2021-09-28,Sharjah,Sharjah Cricket Stadium,Kolkata Knight Riders,field,Kolkata Knight Riders
+1254099,2021,2021-09-28,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Mumbai Indians,field,Mumbai Indians
+1254103,2021,2021-09-29,Dubai,Dubai International Cricket Stadium,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1254091,2021,2021-09-30,Sharjah,Sharjah Cricket Stadium,Chennai Super Kings,field,Chennai Super Kings
+1254102,2021,2021-10-01,Dubai,Dubai International Cricket Stadium,Punjab Kings,field,Punjab Kings
+1254089,2021,2021-10-02,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Rajasthan Royals,field,Rajasthan Royals
+1254112,2021,2021-10-02,Sharjah,Sharjah Cricket Stadium,Delhi Capitals,field,Delhi Capitals
+1254090,2021,2021-10-03,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1254109,2021,2021-10-03,Dubai,Dubai International Cricket Stadium,Sunrisers Hyderabad,bat,Kolkata Knight Riders
+1254110,2021,2021-10-04,Dubai,Dubai International Cricket Stadium,Delhi Capitals,field,Delhi Capitals
+1254093,2021,2021-10-05,Sharjah,Sharjah Cricket Stadium,Mumbai Indians,field,Mumbai Indians
+1254095,2021,2021-10-06,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Royal Challengers Bengaluru,field,Sunrisers Hyderabad
+1254094,2021,2021-10-07,Dubai,Dubai International Cricket Stadium,Punjab Kings,field,Punjab Kings
+1254106,2021,2021-10-07,Sharjah,Sharjah Cricket Stadium,Rajasthan Royals,field,Kolkata Knight Riders
+1254088,2021,2021-10-08,Abu Dhabi,"Sheikh Zayed Stadium, Abu Dhabi",Mumbai Indians,bat,Mumbai Indians
+1254101,2021,2021-10-08,Dubai,Dubai International Cricket Stadium,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1254114,2021,2021-10-10,Dubai,Dubai International Cricket Stadium,Chennai Super Kings,field,Chennai Super Kings
+1254115,2021,2021-10-11,Sharjah,Sharjah Cricket Stadium,Royal Challengers Bengaluru,bat,Kolkata Knight Riders
+1254116,2021,2021-10-13,Sharjah,Sharjah Cricket Stadium,Kolkata Knight Riders,field,Kolkata Knight Riders
+1254117,2021,2021-10-15,Dubai,Dubai International Cricket Stadium,Kolkata Knight Riders,field,Chennai Super Kings
+1304047,2022,2022-03-26,Mumbai,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,field,Kolkata Knight Riders
+1304048,2022,2022-03-27,Mumbai,"Brabourne Stadium, Mumbai",Delhi Capitals,field,Delhi Capitals
+1304049,2022,2022-03-27,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Punjab Kings,field,Punjab Kings
+1304050,2022,2022-03-28,Mumbai,"Wankhede Stadium, Mumbai",Gujarat Titans,field,Gujarat Titans
+1304051,2022,2022-03-29,Pune,"Maharashtra Cricket Association Stadium, Pune",Sunrisers Hyderabad,field,Rajasthan Royals
+1304052,2022,2022-03-30,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1304053,2022,2022-03-31,Mumbai,"Brabourne Stadium, Mumbai",Lucknow Super Giants,field,Lucknow Super Giants
+1304054,2022,2022-04-01,Mumbai,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,field,Kolkata Knight Riders
+1304055,2022,2022-04-02,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Mumbai Indians,field,Rajasthan Royals
+1304056,2022,2022-04-02,Pune,"Maharashtra Cricket Association Stadium, Pune",Delhi Capitals,field,Gujarat Titans
+1304057,2022,2022-04-03,Mumbai,"Brabourne Stadium, Mumbai",Chennai Super Kings,field,Punjab Kings
+1304058,2022,2022-04-04,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Sunrisers Hyderabad,field,Lucknow Super Giants
+1304059,2022,2022-04-05,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1304060,2022,2022-04-06,Pune,"Maharashtra Cricket Association Stadium, Pune",Kolkata Knight Riders,field,Kolkata Knight Riders
+1304061,2022,2022-04-07,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Lucknow Super Giants,field,Lucknow Super Giants
+1304062,2022,2022-04-08,Mumbai,"Brabourne Stadium, Mumbai",Gujarat Titans,field,Gujarat Titans
+1304063,2022,2022-04-09,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1304064,2022,2022-04-09,Pune,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1304065,2022,2022-04-10,Mumbai,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,field,Delhi Capitals
+1304066,2022,2022-04-10,Mumbai,"Wankhede Stadium, Mumbai",Lucknow Super Giants,field,Rajasthan Royals
+1304067,2022,2022-04-11,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1304068,2022,2022-04-12,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Royal Challengers Bengaluru,field,Chennai Super Kings
+1304069,2022,2022-04-13,Pune,"Maharashtra Cricket Association Stadium, Pune",Mumbai Indians,field,Punjab Kings
+1304070,2022,2022-04-14,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Rajasthan Royals,field,Gujarat Titans
+1304071,2022,2022-04-15,Mumbai,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1304072,2022,2022-04-16,Mumbai,"Brabourne Stadium, Mumbai",Mumbai Indians,field,Lucknow Super Giants
+1304073,2022,2022-04-16,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Royal Challengers Bengaluru
+1304074,2022,2022-04-17,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1304075,2022,2022-04-17,Pune,"Maharashtra Cricket Association Stadium, Pune",Gujarat Titans,field,Gujarat Titans
+1304076,2022,2022-04-18,Mumbai,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,field,Rajasthan Royals
+1304077,2022,2022-04-19,Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Lucknow Super Giants,field,Royal Challengers Bengaluru
+1304078,2022,2022-04-20,Mumbai,"Brabourne Stadium, Mumbai",Delhi Capitals,field,Delhi Capitals
+1304079,2022,2022-04-21,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Chennai Super Kings,field,Chennai Super Kings
+1304080,2022,2022-04-22,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Rajasthan Royals
+1304081,2022,2022-04-23,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Gujarat Titans,bat,Gujarat Titans
+1304082,2022,2022-04-23,Mumbai,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1304083,2022,2022-04-24,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Lucknow Super Giants
+1304084,2022,2022-04-25,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Punjab Kings
+1304085,2022,2022-04-26,Pune,"Maharashtra Cricket Association Stadium, Pune",Royal Challengers Bengaluru,field,Rajasthan Royals
+1304086,2022,2022-04-27,Mumbai,"Wankhede Stadium, Mumbai",Gujarat Titans,field,Gujarat Titans
+1304087,2022,2022-04-28,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Delhi Capitals
+1304088,2022,2022-04-29,Pune,"Maharashtra Cricket Association Stadium, Pune",Punjab Kings,field,Lucknow Super Giants
+1304089,2022,2022-04-30,Mumbai,"Brabourne Stadium, Mumbai",Royal Challengers Bengaluru,bat,Gujarat Titans
+1304090,2022,2022-04-30,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Mumbai Indians,field,Mumbai Indians
+1304091,2022,2022-05-01,Mumbai,"Wankhede Stadium, Mumbai",Lucknow Super Giants,bat,Lucknow Super Giants
+1304092,2022,2022-05-01,Pune,"Maharashtra Cricket Association Stadium, Pune",Sunrisers Hyderabad,field,Chennai Super Kings
+1304093,2022,2022-05-02,Mumbai,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,field,Kolkata Knight Riders
+1304094,2022,2022-05-03,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Gujarat Titans,bat,Punjab Kings
+1304095,2022,2022-05-04,Pune,"Maharashtra Cricket Association Stadium, Pune",Chennai Super Kings,field,Royal Challengers Bengaluru
+1304096,2022,2022-05-05,Mumbai,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,field,Delhi Capitals
+1304097,2022,2022-05-06,Mumbai,"Brabourne Stadium, Mumbai",Gujarat Titans,field,Mumbai Indians
+1304098,2022,2022-05-07,Mumbai,"Wankhede Stadium, Mumbai",Punjab Kings,bat,Rajasthan Royals
+1304099,2022,2022-05-07,Pune,"Maharashtra Cricket Association Stadium, Pune",Kolkata Knight Riders,field,Lucknow Super Giants
+1304100,2022,2022-05-08,Mumbai,"Wankhede Stadium, Mumbai",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1304101,2022,2022-05-08,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Delhi Capitals,field,Chennai Super Kings
+1304102,2022,2022-05-09,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Mumbai Indians,field,Kolkata Knight Riders
+1304103,2022,2022-05-10,Pune,"Maharashtra Cricket Association Stadium, Pune",Gujarat Titans,bat,Gujarat Titans
+1304104,2022,2022-05-11,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Delhi Capitals,field,Delhi Capitals
+1304105,2022,2022-05-12,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1304106,2022,2022-05-13,Mumbai,"Brabourne Stadium, Mumbai",Royal Challengers Bengaluru,field,Punjab Kings
+1304107,2022,2022-05-14,Pune,"Maharashtra Cricket Association Stadium, Pune",Kolkata Knight Riders,bat,Kolkata Knight Riders
+1304108,2022,2022-05-15,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,bat,Gujarat Titans
+1304109,2022,2022-05-15,Mumbai,"Brabourne Stadium, Mumbai",Rajasthan Royals,bat,Rajasthan Royals
+1304110,2022,2022-05-16,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Punjab Kings,field,Delhi Capitals
+1304111,2022,2022-05-17,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Sunrisers Hyderabad
+1304112,2022,2022-05-18,Navi Mumbai,"Dr DY Patil Sports Academy, Navi Mumbai",Lucknow Super Giants,bat,Lucknow Super Giants
+1304113,2022,2022-05-19,Mumbai,"Wankhede Stadium, Mumbai",Gujarat Titans,bat,Royal Challengers Bengaluru
+1304114,2022,2022-05-20,Mumbai,"Brabourne Stadium, Mumbai",Chennai Super Kings,bat,Rajasthan Royals
+1304115,2022,2022-05-21,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1304116,2022,2022-05-22,Mumbai,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,bat,Punjab Kings
+1312197,2022,2022-05-24,Kolkata,"Eden Gardens, Kolkata",Gujarat Titans,field,Gujarat Titans
+1312198,2022,2022-05-25,Kolkata,"Eden Gardens, Kolkata",Lucknow Super Giants,field,Royal Challengers Bengaluru
+1312199,2022,2022-05-27,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Rajasthan Royals,field,Rajasthan Royals
+1312200,2022,2022-05-29,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Rajasthan Royals,bat,Gujarat Titans
+1359475,2023,2023-03-31,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,field,Gujarat Titans
+1359477,2023,2023-04-01,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Delhi Capitals,field,Lucknow Super Giants
+1359478,2023,2023-04-02,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Rajasthan Royals
+1359479,2023,2023-04-02,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1359480,2023,2023-04-03,Chennai,MA Chidambaram Stadium,Lucknow Super Giants,field,Chennai Super Kings
+1359481,2023,2023-04-04,Delhi,Arun Jaitley Stadium,Gujarat Titans,field,Gujarat Titans
+1359482,2023,2023-04-05,Guwahati,"Barsapara Cricket Stadium, Guwahati",Rajasthan Royals,field,Punjab Kings
+1359483,2023,2023-04-06,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Kolkata Knight Riders
+1359484,2023,2023-04-07,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Sunrisers Hyderabad,bat,Lucknow Super Giants
+1359485,2023,2023-04-08,Guwahati,"Barsapara Cricket Stadium, Guwahati",Delhi Capitals,field,Rajasthan Royals
+1359486,2023,2023-04-08,Mumbai,"Wankhede Stadium, Mumbai",Chennai Super Kings,field,Chennai Super Kings
+1359487,2023,2023-04-09,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,bat,Kolkata Knight Riders
+1359488,2023,2023-04-09,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1359489,2023,2023-04-10,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Lucknow Super Giants,field,Lucknow Super Giants
+1359490,2023,2023-04-11,Delhi,Arun Jaitley Stadium,Mumbai Indians,field,Mumbai Indians
+1359491,2023,2023-04-12,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Rajasthan Royals
+1359492,2023,2023-04-13,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Gujarat Titans,field,Gujarat Titans
+1359493,2023,2023-04-14,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Sunrisers Hyderabad
+1359494,2023,2023-04-15,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Delhi Capitals,field,Royal Challengers Bengaluru
+1359495,2023,2023-04-15,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Punjab Kings,field,Punjab Kings
+1359496,2023,2023-04-16,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1359497,2023,2023-04-16,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Rajasthan Royals,field,Rajasthan Royals
+1359498,2023,2023-04-17,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Chennai Super Kings
+1359499,2023,2023-04-18,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Mumbai Indians
+1359500,2023,2023-04-19,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Lucknow Super Giants
+1359501,2023,2023-04-20,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Royal Challengers Bengaluru
+1359502,2023,2023-04-20,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Delhi Capitals
+1359503,2023,2023-04-21,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1359504,2023,2023-04-22,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Gujarat Titans,bat,Gujarat Titans
+1359505,2023,2023-04-22,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Punjab Kings
+1359506,2023,2023-04-23,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Rajasthan Royals,field,Royal Challengers Bengaluru
+1359507,2023,2023-04-23,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Chennai Super Kings
+1359508,2023,2023-04-24,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Delhi Capitals,bat,Delhi Capitals
+1359509,2023,2023-04-25,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,field,Gujarat Titans
+1359510,2023,2023-04-26,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Kolkata Knight Riders
+1359511,2023,2023-04-27,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Rajasthan Royals
+1359512,2023,2023-04-28,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Punjab Kings,field,Lucknow Super Giants
+1359513,2023,2023-04-29,Kolkata,"Eden Gardens, Kolkata",Gujarat Titans,field,Gujarat Titans
+1359514,2023,2023-04-29,Delhi,Arun Jaitley Stadium,Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1359515,2023,2023-04-30,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Punjab Kings
+1359516,2023,2023-04-30,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,bat,Mumbai Indians
+1359517,2023,2023-05-01,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1359518,2023,2023-05-02,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Delhi Capitals,bat,Delhi Capitals
+1359520,2023,2023-05-03,Chandigarh,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Mumbai Indians,field,Mumbai Indians
+1359521,2023,2023-05-04,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Kolkata Knight Riders,bat,Kolkata Knight Riders
+1359522,2023,2023-05-05,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Gujarat Titans
+1359523,2023,2023-05-06,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1359524,2023,2023-05-06,Delhi,Arun Jaitley Stadium,Royal Challengers Bengaluru,bat,Delhi Capitals
+1359525,2023,2023-05-07,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Lucknow Super Giants,field,Gujarat Titans
+1359526,2023,2023-05-07,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Sunrisers Hyderabad
+1359527,2023,2023-05-08,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,bat,Kolkata Knight Riders
+1359528,2023,2023-05-09,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1359529,2023,2023-05-10,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Chennai Super Kings
+1359530,2023,2023-05-11,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,field,Rajasthan Royals
+1359531,2023,2023-05-12,Mumbai,"Wankhede Stadium, Mumbai",Gujarat Titans,field,Mumbai Indians
+1359532,2023,2023-05-13,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Lucknow Super Giants
+1359533,2023,2023-05-13,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Punjab Kings
+1359534,2023,2023-05-14,Jaipur,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1359535,2023,2023-05-14,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Kolkata Knight Riders
+1359536,2023,2023-05-15,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Sunrisers Hyderabad,field,Gujarat Titans
+1359537,2023,2023-05-16,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Mumbai Indians,field,Lucknow Super Giants
+1359538,2023,2023-05-17,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Punjab Kings,field,Delhi Capitals
+1359539,2023,2023-05-18,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1359540,2023,2023-05-19,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Rajasthan Royals,field,Rajasthan Royals
+1359541,2023,2023-05-20,Delhi,Arun Jaitley Stadium,Chennai Super Kings,bat,Chennai Super Kings
+1359542,2023,2023-05-20,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Lucknow Super Giants
+1359543,2023,2023-05-21,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1359544,2023,2023-05-21,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Gujarat Titans,field,Gujarat Titans
+1370350,2023,2023-05-23,Chennai,MA Chidambaram Stadium,Gujarat Titans,field,Chennai Super Kings
+1370351,2023,2023-05-24,Chennai,MA Chidambaram Stadium,Mumbai Indians,bat,Mumbai Indians
+1370352,2023,2023-05-26,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,field,Gujarat Titans
+1422119,2024,2024-03-22,Chennai,MA Chidambaram Stadium,Royal Challengers Bengaluru,bat,Chennai Super Kings
+1422120,2024,2024-03-23,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,field,Punjab Kings
+1422121,2024,2024-03-23,Kolkata,"Eden Gardens, Kolkata",Sunrisers Hyderabad,field,Kolkata Knight Riders
+1422122,2024,2024-03-24,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Rajasthan Royals
+1422123,2024,2024-03-24,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,field,Gujarat Titans
+1422124,2024,2024-03-25,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1422125,2024,2024-03-26,Chennai,MA Chidambaram Stadium,Gujarat Titans,field,Chennai Super Kings
+1422126,2024,2024-03-27,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,field,Sunrisers Hyderabad
+1422127,2024,2024-03-28,Jaipur,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,field,Rajasthan Royals
+1422128,2024,2024-03-29,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Kolkata Knight Riders,field,Kolkata Knight Riders
+1422129,2024,2024-03-30,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,bat,Lucknow Super Giants
+1422130,2024,2024-03-31,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Sunrisers Hyderabad,bat,Gujarat Titans
+1422131,2024,2024-03-31,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Delhi Capitals,bat,Delhi Capitals
+1422132,2024,2024-04-01,Mumbai,"Wankhede Stadium, Mumbai",Rajasthan Royals,field,Rajasthan Royals
+1422133,2024,2024-04-02,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Lucknow Super Giants
+1422134,2024,2024-04-03,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Kolkata Knight Riders,bat,Kolkata Knight Riders
+1422135,2024,2024-04-04,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Punjab Kings,field,Punjab Kings
+1422136,2024,2024-04-05,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1422137,2024,2024-04-06,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+1422138,2024,2024-04-07,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Mumbai Indians
+1422139,2024,2024-04-07,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,bat,Lucknow Super Giants
+1426260,2024,2024-04-08,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1426261,2024,2024-04-09,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,field,Sunrisers Hyderabad
+1426262,2024,2024-04-10,Jaipur,"Sawai Mansingh Stadium, Jaipur",Gujarat Titans,field,Gujarat Titans
+1426263,2024,2024-04-11,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1426264,2024,2024-04-12,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,bat,Delhi Capitals
+1426265,2024,2024-04-13,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Rajasthan Royals,field,Rajasthan Royals
+1426266,2024,2024-04-14,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1426267,2024,2024-04-14,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Chennai Super Kings
+1426268,2024,2024-04-15,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Sunrisers Hyderabad
+1426269,2024,2024-04-16,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,field,Rajasthan Royals
+1426270,2024,2024-04-17,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Delhi Capitals,field,Delhi Capitals
+1426271,2024,2024-04-18,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,field,Mumbai Indians
+1426272,2024,2024-04-19,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,field,Lucknow Super Giants
+1426273,2024,2024-04-20,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Sunrisers Hyderabad
+1426274,2024,2024-04-21,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Kolkata Knight Riders
+1426275,2024,2024-04-21,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,bat,Gujarat Titans
+1426276,2024,2024-04-22,Jaipur,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,bat,Rajasthan Royals
+1426277,2024,2024-04-23,Chennai,MA Chidambaram Stadium,Lucknow Super Giants,field,Lucknow Super Giants
+1426278,2024,2024-04-24,Delhi,Arun Jaitley Stadium,Gujarat Titans,field,Delhi Capitals
+1426279,2024,2024-04-25,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru
+1426280,2024,2024-04-26,Kolkata,"Eden Gardens, Kolkata",Punjab Kings,field,Punjab Kings
+1426281,2024,2024-04-27,Delhi,Arun Jaitley Stadium,Mumbai Indians,field,Delhi Capitals
+1426282,2024,2024-04-27,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Rajasthan Royals,field,Rajasthan Royals
+1426283,2024,2024-04-28,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1426284,2024,2024-04-28,Chennai,MA Chidambaram Stadium,Sunrisers Hyderabad,field,Chennai Super Kings
+1426285,2024,2024-04-29,Kolkata,"Eden Gardens, Kolkata",Delhi Capitals,bat,Kolkata Knight Riders
+1426286,2024,2024-04-30,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,field,Lucknow Super Giants
+1426287,2024,2024-05-01,Chennai,MA Chidambaram Stadium,Punjab Kings,field,Punjab Kings
+1426288,2024,2024-05-02,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1426289,2024,2024-05-03,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Kolkata Knight Riders
+1426290,2024,2024-05-04,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1426291,2024,2024-05-05,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Punjab Kings,field,Chennai Super Kings
+1426292,2024,2024-05-05,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,field,Kolkata Knight Riders
+1426293,2024,2024-05-06,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1426294,2024,2024-05-07,Delhi,Arun Jaitley Stadium,Rajasthan Royals,field,Delhi Capitals
+1426295,2024,2024-05-08,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Lucknow Super Giants,bat,Sunrisers Hyderabad
+1426296,2024,2024-05-09,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Punjab Kings,field,Royal Challengers Bengaluru
+1426297,2024,2024-05-10,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Chennai Super Kings,field,Gujarat Titans
+1426298,2024,2024-05-11,Kolkata,"Eden Gardens, Kolkata",Mumbai Indians,field,Kolkata Knight Riders
+1426299,2024,2024-05-12,Chennai,MA Chidambaram Stadium,Rajasthan Royals,bat,Chennai Super Kings
+1426300,2024,2024-05-12,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Delhi Capitals,field,Royal Challengers Bengaluru
+1426302,2024,2024-05-14,Delhi,Arun Jaitley Stadium,Lucknow Super Giants,field,Delhi Capitals
+1426303,2024,2024-05-15,Guwahati,"Barsapara Cricket Stadium, Guwahati",Rajasthan Royals,bat,Punjab Kings
+1426305,2024,2024-05-17,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Lucknow Super Giants
+1426306,2024,2024-05-18,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Chennai Super Kings,field,Royal Challengers Bengaluru
+1426307,2024,2024-05-19,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,bat,Sunrisers Hyderabad
+1426309,2024,2024-05-21,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Sunrisers Hyderabad,bat,Kolkata Knight Riders
+1426310,2024,2024-05-22,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Rajasthan Royals,field,Rajasthan Royals
+1426311,2024,2024-05-24,Chennai,MA Chidambaram Stadium,Rajasthan Royals,field,Sunrisers Hyderabad
+1426312,2024,2024-05-26,Chennai,MA Chidambaram Stadium,Sunrisers Hyderabad,bat,Kolkata Knight Riders
+1473438,2025,2025-03-22,Kolkata,"Eden Gardens, Kolkata",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1473439,2025,2025-03-23,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Rajasthan Royals,field,Sunrisers Hyderabad
+1473440,2025,2025-03-23,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1473441,2025,2025-03-24,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Delhi Capitals,field,Delhi Capitals
+1473442,2025,2025-03-25,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,field,Punjab Kings
+1473443,2025,2025-03-26,Guwahati,"Barsapara Cricket Stadium, Guwahati",Kolkata Knight Riders,field,Kolkata Knight Riders
+1473444,2025,2025-03-27,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Lucknow Super Giants,field,Lucknow Super Giants
+1473445,2025,2025-03-28,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Royal Challengers Bengaluru
+1473446,2025,2025-03-29,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Mumbai Indians,field,Gujarat Titans
+1473447,2025,2025-03-30,Visakhapatnam,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Sunrisers Hyderabad,bat,Delhi Capitals
+1473448,2025,2025-03-30,Guwahati,"Barsapara Cricket Stadium, Guwahati",Chennai Super Kings,field,Rajasthan Royals
+1473449,2025,2025-03-31,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1473450,2025,2025-04-01,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Punjab Kings,field,Punjab Kings
+1473451,2025,2025-04-02,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Gujarat Titans,field,Gujarat Titans
+1473452,2025,2025-04-03,Kolkata,"Eden Gardens, Kolkata",Sunrisers Hyderabad,field,Kolkata Knight Riders
+1473453,2025,2025-04-04,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Mumbai Indians,field,Lucknow Super Giants
+1473454,2025,2025-04-05,Chennai,MA Chidambaram Stadium,Delhi Capitals,bat,Delhi Capitals
+1473455,2025,2025-04-05,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,field,Rajasthan Royals
+1473457,2025,2025-04-06,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Gujarat Titans,field,Gujarat Titans
+1473458,2025,2025-04-07,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Royal Challengers Bengaluru
+1473456,2025,2025-04-08,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Lucknow Super Giants
+1473459,2025,2025-04-08,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,bat,Punjab Kings
+1473460,2025,2025-04-09,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Rajasthan Royals,field,Gujarat Titans
+1473461,2025,2025-04-10,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Delhi Capitals,field,Delhi Capitals
+1473462,2025,2025-04-11,Chennai,MA Chidambaram Stadium,Kolkata Knight Riders,field,Kolkata Knight Riders
+1473463,2025,2025-04-12,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,field,Lucknow Super Giants
+1473464,2025,2025-04-12,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,bat,Sunrisers Hyderabad
+1473465,2025,2025-04-13,Jaipur,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1473466,2025,2025-04-13,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Mumbai Indians
+1473467,2025,2025-04-14,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Chennai Super Kings,field,Chennai Super Kings
+1473468,2025,2025-04-15,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,bat,Punjab Kings
+1473469,2025,2025-04-16,Delhi,Arun Jaitley Stadium,Rajasthan Royals,field,
+1473470,2025,2025-04-17,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1473471,2025,2025-04-18,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Punjab Kings,field,Punjab Kings
+1473472,2025,2025-04-19,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,field,Gujarat Titans
+1473473,2025,2025-04-19,Jaipur,"Sawai Mansingh Stadium, Jaipur",Lucknow Super Giants,bat,Lucknow Super Giants
+1473474,2025,2025-04-20,Mohali,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1473475,2025,2025-04-20,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1473476,2025,2025-04-21,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Gujarat Titans
+1473477,2025,2025-04-22,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Delhi Capitals,field,Delhi Capitals
+1473478,2025,2025-04-23,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Mumbai Indians,field,Mumbai Indians
+1473479,2025,2025-04-24,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Rajasthan Royals,field,Royal Challengers Bengaluru
+1473480,2025,2025-04-25,Chennai,MA Chidambaram Stadium,Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1473482,2025,2025-04-27,Mumbai,"Wankhede Stadium, Mumbai",Lucknow Super Giants,field,Mumbai Indians
+1473483,2025,2025-04-27,Delhi,Arun Jaitley Stadium,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1473484,2025,2025-04-28,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+1473485,2025,2025-04-29,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Kolkata Knight Riders
+1473486,2025,2025-04-30,Chennai,MA Chidambaram Stadium,Punjab Kings,field,Punjab Kings
+1473487,2025,2025-05-01,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Mumbai Indians
+1473488,2025,2025-05-02,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Sunrisers Hyderabad,field,Gujarat Titans
+1473489,2025,2025-05-03,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Chennai Super Kings,field,Royal Challengers Bengaluru
+1473490,2025,2025-05-04,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Kolkata Knight Riders
+1473491,2025,2025-05-04,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Lucknow Super Giants,field,Punjab Kings
+1473494,2025,2025-05-07,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,bat,Chennai Super Kings
+1473497,2025,2025-05-18,Jaipur,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,bat,Punjab Kings
+1473498,2025,2025-05-18,Delhi,Arun Jaitley Stadium,Gujarat Titans,field,Gujarat Titans
+1473499,2025,2025-05-19,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1473500,2025,2025-05-20,Delhi,Arun Jaitley Stadium,Rajasthan Royals,field,Rajasthan Royals
+1473501,2025,2025-05-21,Mumbai,"Wankhede Stadium, Mumbai",Delhi Capitals,field,Mumbai Indians
+1473502,2025,2025-05-22,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,field,Lucknow Super Giants
+1473503,2025,2025-05-23,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Royal Challengers Bengaluru,field,Sunrisers Hyderabad
+1485779,2025,2025-05-24,Jaipur,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,field,Delhi Capitals
+1473504,2025,2025-05-25,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Chennai Super Kings,bat,Chennai Super Kings
+1473505,2025,2025-05-25,Delhi,Arun Jaitley Stadium,Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1473506,2025,2025-05-26,Jaipur,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,field,Punjab Kings
+1473507,2025,2025-05-27,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1473508,2025,2025-05-29,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1473509,2025,2025-05-30,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mumbai Indians,bat,Mumbai Indians
+1473510,2025,2025-06-01,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Punjab Kings,field,Punjab Kings
+1473511,2025,2025-06-03,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Punjab Kings,field,Royal Challengers Bengaluru
+1527674,2026,2026-03-28,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1527675,2026,2026-03-29,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1527676,2026,2026-03-30,Guwahati,"Barsapara Cricket Stadium, Guwahati",Rajasthan Royals,field,Rajasthan Royals
+1527677,2026,2026-03-31,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,field,Punjab Kings
+1527678,2026,2026-04-01,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Delhi Capitals,field,Delhi Capitals
+1527679,2026,2026-04-02,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Sunrisers Hyderabad
+1527680,2026,2026-04-03,Chennai,MA Chidambaram Stadium,Punjab Kings,field,Punjab Kings
+1527681,2026,2026-04-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Delhi Capitals
+1527682,2026,2026-04-04,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Rajasthan Royals,bat,Rajasthan Royals
+1527683,2026,2026-04-05,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Lucknow Super Giants,field,Lucknow Super Giants
+1527684,2026,2026-04-05,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Chennai Super Kings,field,Royal Challengers Bengaluru
+1527686,2026,2026-04-07,Guwahati,"Barsapara Cricket Stadium, Guwahati",Mumbai Indians,field,Rajasthan Royals
+1527687,2026,2026-04-08,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Gujarat Titans
+1527688,2026,2026-04-09,Kolkata,"Eden Gardens, Kolkata",Lucknow Super Giants,field,Lucknow Super Giants
+1527689,2026,2026-04-10,Guwahati,"Barsapara Cricket Stadium, Guwahati",Rajasthan Royals,field,Rajasthan Royals
+1527690,2026,2026-04-11,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Punjab Kings,field,Punjab Kings
+1527691,2026,2026-04-11,Chennai,MA Chidambaram Stadium,Delhi Capitals,field,Chennai Super Kings
+1527692,2026,2026-04-12,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Gujarat Titans,field,Gujarat Titans
+1527693,2026,2026-04-12,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Royal Challengers Bengaluru
+1529264,2026,2026-04-13,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Rajasthan Royals,field,Sunrisers Hyderabad
+1529265,2026,2026-04-14,Chennai,MA Chidambaram Stadium,Kolkata Knight Riders,field,Chennai Super Kings
+1529266,2026,2026-04-15,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1529267,2026,2026-04-16,Mumbai,"Wankhede Stadium, Mumbai",Punjab Kings,field,Punjab Kings
+1529268,2026,2026-04-17,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Kolkata Knight Riders,bat,Gujarat Titans
+1529269,2026,2026-04-18,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Delhi Capitals,field,Delhi Capitals
+1529270,2026,2026-04-18,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Chennai Super Kings,field,Sunrisers Hyderabad
+1529271,2026,2026-04-19,Kolkata,"Eden Gardens, Kolkata",Rajasthan Royals,bat,Kolkata Knight Riders
+1529272,2026,2026-04-19,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Lucknow Super Giants,field,Punjab Kings
+1529273,2026,2026-04-20,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,field,Mumbai Indians
+1529274,2026,2026-04-21,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Delhi Capitals,field,Sunrisers Hyderabad
+1529275,2026,2026-04-22,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,field,Rajasthan Royals
+1529276,2026,2026-04-23,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Chennai Super Kings
+1529277,2026,2026-04-24,Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1529278,2026,2026-04-25,Delhi,Arun Jaitley Stadium,Delhi Capitals,bat,Punjab Kings
+1529279,2026,2026-04-25,Jaipur,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,field,Sunrisers Hyderabad
+1529280,2026,2026-04-26,Chennai,MA Chidambaram Stadium,Gujarat Titans,field,Gujarat Titans
+1529281,2026,2026-04-26,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,field,
+1529282,2026,2026-04-27,Delhi,Arun Jaitley Stadium,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1529283,2026,2026-04-28,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Rajasthan Royals,field,Rajasthan Royals
+1529284,2026,2026-04-29,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,bat,Sunrisers Hyderabad
+1529285,2026,2026-04-30,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,field,Gujarat Titans
+1529286,2026,2026-05-01,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,bat,Delhi Capitals
+1529287,2026,2026-05-02,Chennai,MA Chidambaram Stadium,Mumbai Indians,bat,Chennai Super Kings
+1529288,2026,2026-05-03,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Kolkata Knight Riders
+1529289,2026,2026-05-03,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Gujarat Titans,field,Gujarat Titans
+1529290,2026,2026-05-04,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Mumbai Indians
+1529291,2026,2026-05-05,Delhi,Arun Jaitley Stadium,Delhi Capitals,bat,Chennai Super Kings
+1529292,2026,2026-05-06,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Punjab Kings,field,Sunrisers Hyderabad
+1529294,2026,2026-05-08,Delhi,Arun Jaitley Stadium,Kolkata Knight Riders,field,Kolkata Knight Riders
+1529295,2026,2026-05-09,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Gujarat Titans
+1529296,2026,2026-05-10,Chennai,MA Chidambaram Stadium,Chennai Super Kings,field,Chennai Super Kings
+1529297,2026,2026-05-10,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1529298,2026,2026-05-11,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Delhi Capitals,field,Delhi Capitals
+1529299,2026,2026-05-12,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Sunrisers Hyderabad,field,Gujarat Titans
+1529300,2026,2026-05-13,Raipur,"Shaheed Veer Narayan Singh International Stadium, Raipur",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
+1529301,2026,2026-05-14,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Mumbai Indians,field,Mumbai Indians
+1529302,2026,2026-05-15,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow Super Giants,field,Lucknow Super Giants
+1529303,2026,2026-05-16,Kolkata,"Eden Gardens, Kolkata",Gujarat Titans,field,Kolkata Knight Riders
+1529304,2026,2026-05-17,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Punjab Kings,field,Royal Challengers Bengaluru
+1529305,2026,2026-05-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,field,Delhi Capitals
+1529306,2026,2026-05-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,bat,Sunrisers Hyderabad
+1529307,2026,2026-05-19,Jaipur,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,field,Rajasthan Royals
+1529308,2026,2026-05-20,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Kolkata Knight Riders
+1529309,2026,2026-05-21,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Chennai Super Kings,field,Gujarat Titans
+1529310,2026,2026-05-22,Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Sunrisers Hyderabad,bat,Sunrisers Hyderabad
+1529311,2026,2026-05-23,Lucknow,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Punjab Kings,field,Punjab Kings
+1529312,2026,2026-05-24,Mumbai,"Wankhede Stadium, Mumbai",Mumbai Indians,field,Rajasthan Royals
+1529313,2026,2026-05-24,Kolkata,"Eden Gardens, Kolkata",Kolkata Knight Riders,field,Delhi Capitals
+1535462,2026,2026-05-26,Dharamsala,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Gujarat Titans,field,Royal Challengers Bengaluru
+1535463,2026,2026-05-27,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Sunrisers Hyderabad,field,Rajasthan Royals
+1535464,2026,2026-05-29,New Chandigarh,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Rajasthan Royals,bat,Gujarat Titans
+1535465,2026,2026-05-31,Ahmedabad,"Narendra Modi Stadium, Ahmedabad",Royal Challengers Bengaluru,field,Royal Challengers Bengaluru
